@@ -46,4 +46,6 @@
 - [x] `npm test`、`npm run check`、`PUBLIC_SITE_URL=https://okuritsu-soroban.com npm run build`を実行する。
 - [x] sitemap60件・雛形6件noindex、25ページのtitle/description、375pxの横はみ出しを確認する。
 - [x] 変更前後の400・600・900万円のtitle/descriptionを一覧化する。
-- [ ] 本番へ公開し、HTTP 200と新しいtitle/descriptionを実測する。
+- [x] 本番へ公開し、HTTP 200と新しいtitle/descriptionを実測する。
+
+公開先：`https://e07f027c.dokuritsu-soroban.pages.dev`（Cloudflare Pages本番ブランチ）。独自ドメインの`/nenshu/400/`・`/nenshu/600/`・`/nenshu/900/`がHTTP 200で、新しいtitleとdescriptionを返すことを確認した。公開サイトマップは60件、雛形6件はnoindexかつサイトマップ外。
