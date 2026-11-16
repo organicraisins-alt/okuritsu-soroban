@@ -15,13 +15,15 @@ import {
 import { yen, man } from '../lib/tax/format';
 import { renderPR } from '../lib/tools/markup';
 import { taxAndInsuranceTotal } from '../lib/tax/page-summary';
+import { incomeSearchCopy } from '../lib/content/income-copy';
 interface Props {
   amount: number;
 }
 const { amount } = Astro.props,
   profit = amount * 10000,
   m = incomeSummary(profit);
-const title = `フリーランス・個人事業主の年収（利益）${amount.toLocaleString('ja-JP')}万円の手取りは？`;
+const copy = incomeSearchCopy(amount, m.result);
+const burden = taxAndInsuranceTotal(m.result);
 const index = incomeAmounts.indexOf(amount),
   previous = incomeAmounts[index - 1],
   next = incomeAmounts[index + 1];
@@ -34,8 +36,8 @@ const capNames = {
 ---
 
 <BaseLayout
-  title={`フリーランス利益${amount}万円の手取りと税金はいくら？`}
-  description={`利益${amount}万円の手取りは年間${m.annualText}、月${m.monthlyText}が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。`}
+  title={copy.title}
+  description={copy.description}
   breadcrumbs={[
     { name: 'ホーム', path: '/' },
     { name: '年収別の手取り早見表', path: '/nenshu/' },
@@ -45,18 +47,26 @@ const capNames = {
   <article class="wrap income-article">
     <header class="sec-title">
       <span class="kicker">令和8年分・単身の個人事業主</span>
-      <h1>{title}</h1>
-      <p>
-        このページの「年収」は売上ではなく、経費を引いた後の利益です。売上が同じでも経費・年齢・申告方法によって手取りは変わります。
-      </p>
+      <h1>{copy.title}</h1>
     </header>
     <section class="headline">
-      <h2>利益{man(profit)}の手取りの目安</h2>
-      <div class="big">{m.annualText}</div>
-      <p>
-        税金と保険料の合計：
-        <strong>{yen(taxAndInsuranceTotal(m.result))}</strong>（
-        <a href="#income-breakdown">内訳</a>）
+      <h2>利益{man(profit)}の税金と手取りの目安</h2>
+      <div class="income-primary-grid">
+        <div class="income-primary-metric">
+          <span class="income-primary-label">税金と保険料の合計</span>
+          <strong class="big">{yen(burden)}</strong>
+          <a href="#income-breakdown">税金・保険料の内訳を見る</a>
+        </div>
+        <div class="income-primary-metric">
+          <span class="income-primary-label">手取り</span>
+          <strong class="big">{m.annualText}</strong>
+          <span class="income-primary-caption">月あたり {m.monthlyText}</span>
+        </div>
+      </div>
+      <p class="income-profit-note">
+        ここでの年収は売上から経費を引いた利益です。売上で考える場合は
+        <a href="/nenshu/#sales-profit">早見表の換算</a>
+        へ。売上が同じでも経費・年齢・申告方法によって手取りは変わります。
       </p>
       {employeeAmounts.includes(amount) && (
         <p>

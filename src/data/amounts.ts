@@ -9,4 +9,4 @@ export const employeeAmounts = Array.from(
 export const contentUpdated = '2026-10-26';
 
 // Page copy/navigation update, separate from the unchanged calculation-data date.
-export const incomePagesUpdated = '2026-11-03';
+export const incomePagesUpdated = '2026-11-17';
