@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-10-27T08:45:03.877Z",
+  "checkedAt": "2026-12-17T02:52:45.872Z",
   "origin": "https://okuritsu-soroban.com",
   "pages": [
     {
@@ -23,6 +23,21 @@
       "newContent": true
     },
     {
+      "path": "/tanka/60/",
+      "status": 200,
+      "newContent": true
+    },
+    {
+      "path": "/tools/gyakusan/",
+      "status": 200,
+      "newContent": true
+    },
+    {
+      "path": "/guide/shouhizei/",
+      "status": 200,
+      "newContent": true
+    },
+    {
       "path": "/logic/",
       "status": 200,
       "newContent": true
@@ -41,7 +56,7 @@
     "children": [
       "https://okuritsu-soroban.com/sitemap-0.xml"
     ],
-    "count": 60,
+    "count": 72,
     "stubsExcluded": true,
     "urls": [
       "https://okuritsu-soroban.com/",
@@ -55,6 +70,7 @@
       "https://okuritsu-soroban.com/guide/kojin-jigyouzei/",
       "https://okuritsu-soroban.com/guide/kokuho-takai/",
       "https://okuritsu-soroban.com/guide/shiharai-calendar/",
+      "https://okuritsu-soroban.com/guide/shouhizei/",
       "https://okuritsu-soroban.com/guide/yotei-nouzei/",
       "https://okuritsu-soroban.com/guide/zeisei-kaisei-2026/",
       "https://okuritsu-soroban.com/hikaku/kaishain-400/",
@@ -101,6 +117,17 @@
       "https://okuritsu-soroban.com/shokugyo/illustrator/",
       "https://okuritsu-soroban.com/shokugyo/video/",
       "https://okuritsu-soroban.com/shokugyo/writer/",
+      "https://okuritsu-soroban.com/tanka/",
+      "https://okuritsu-soroban.com/tanka/40/",
+      "https://okuritsu-soroban.com/tanka/50/",
+      "https://okuritsu-soroban.com/tanka/60/",
+      "https://okuritsu-soroban.com/tanka/70/",
+      "https://okuritsu-soroban.com/tanka/80/",
+      "https://okuritsu-soroban.com/tanka/90/",
+      "https://okuritsu-soroban.com/tanka/100/",
+      "https://okuritsu-soroban.com/tanka/110/",
+      "https://okuritsu-soroban.com/tanka/120/",
+      "https://okuritsu-soroban.com/tools/gyakusan/",
       "https://okuritsu-soroban.com/tools/houjinka/",
       "https://okuritsu-soroban.com/tools/invoice/",
       "https://okuritsu-soroban.com/tools/tedori/"
