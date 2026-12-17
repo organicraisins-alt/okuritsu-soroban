@@ -1739,3 +1739,25 @@ svg.chart {
   word-break: keep-all;
   overflow-wrap: normal;
 }
+
+.income-article table.compact-table {
+  min-width: 480px;
+}
+
+/* 資産推移の表を開いても、ページではなく表の中だけを横スクロールさせる。 */
+[data-oku-result] {
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+}
+[data-oku-result] > * {
+  min-width: 0;
+}
+
+#reverse-form .field {
+  grid-template-columns: minmax(0, 1fr);
+}
+#reverse-form select {
+  width: 100%;
+  min-width: 0;
+  text-overflow: ellipsis;
+}

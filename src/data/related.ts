@@ -1,4 +1,4 @@
-import { incomeAmounts, employeeAmounts } from './amounts';
+import { incomeAmounts, employeeAmounts, unitPrices } from './amounts';
 export interface Related {
   href: string;
   label: string;
@@ -11,6 +11,22 @@ const employee = (amount: number): Related => ({
   href: `/hikaku/kaishain-${amount}/`,
   label: `会社員年収${amount}万円と同じ手取りに必要な売上`,
 });
+const unitPrice = (unit: number): Related => ({
+  href: `/tanka/${unit}/`,
+  label: `月単価${unit}万円の手取りと消費税`,
+});
+const unitHub = {
+  href: '/tanka/',
+  label: '月単価40万〜120万円の手取り早見表',
+};
+const reverse = {
+  href: '/tools/gyakusan/',
+  label: 'ほしい手取りから必要な売上を逆算',
+};
+const consumption = {
+  href: '/guide/shouhizei/',
+  label: '消費税の納税額を3割特例と簡易課税で比較',
+};
 const oku = { href: '/okuritsu/', label: '積立と利回りの条件から億率を計算' };
 const tedori = {
   href: '/tools/tedori/',
@@ -58,10 +74,20 @@ const logic = {
 };
 const byPath: Record<string, Related[]> = {
   '/': [tedori, houjinka, hub],
-  '/nenshu/': [tedori, employee(600), oku],
-  '/tools/tedori/': [calendar, houjinka, expense],
+  '/tanka/': [reverse, consumption, hub],
+  '/tools/gyakusan/': [unitHub, tedori, hub],
+  '/guide/shouhizei/': [
+    {
+      href: '/tools/invoice/',
+      label: 'インボイス登録の有無と消費税を自分の条件で計算',
+    },
+    unitHub,
+    filing,
+  ],
+  '/nenshu/': [unitHub, tedori, employee(600)],
+  '/tools/tedori/': [reverse, calendar, houjinka],
   '/tools/houjinka/': [income(800), tax, oku],
-  '/tools/invoice/': [tedori, expense, filing],
+  '/tools/invoice/': [consumption, tedori, filing],
   '/guide/juminzei-itsu/': [calendar, firstYear, tedori],
   '/guide/shiharai-calendar/': [
     {
@@ -109,6 +135,25 @@ export function relatedPages(path: string): Related[] {
         ? [employee(employeeAmounts[index + 1]!)]
         : []),
       income(amount),
+      oku,
+    ];
+  }
+  const unitMatch = path.match(/^\/tanka\/(\d+)\/$/);
+  if (unitMatch && unitPrices.includes(Number(unitMatch[1]))) {
+    const unit = Number(unitMatch[1]);
+    const index = unitPrices.indexOf(unit);
+    // 経費10%を引いた年間利益に最も近い利益別ページ
+    const profit = unit * 12 * 0.9;
+    const closest = incomeAmounts.reduce((a, b) =>
+      Math.abs(b - profit) < Math.abs(a - profit) ? b : a,
+    );
+    return [
+      ...(index > 0 ? [unitPrice(unitPrices[index - 1]!)] : []),
+      ...(index < unitPrices.length - 1
+        ? [unitPrice(unitPrices[index + 1]!)]
+        : []),
+      income(closest),
+      consumption,
       oku,
     ];
   }

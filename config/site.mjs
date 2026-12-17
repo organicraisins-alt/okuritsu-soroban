@@ -94,16 +94,19 @@ export function siteIdentity(site) {
 export function ogImagePath(path) {
   const income = path.match(/^\/nenshu\/(\d+)\/$/),
     employee = path.match(/^\/hikaku\/kaishain-(\d+)\/$/),
+    unit = path.match(/^\/tanka\/(\d+)\/$/),
     job = path.match(/^\/shokugyo\/([a-z]+)\/$/);
   const slug = income
     ? `nenshu-${income[1]}`
     : employee
       ? `kaishain-${employee[1]}`
-      : job
-        ? `shokugyo-${job[1]}`
-        : path === '/okuritsu/'
-          ? 'okuritsu'
-          : 'default';
+      : unit
+        ? `tanka-${unit[1]}`
+        : job
+          ? `shokugyo-${job[1]}`
+          : path === '/okuritsu/'
+            ? 'okuritsu'
+            : 'default';
   return `/og/${slug}.png`;
 }
 

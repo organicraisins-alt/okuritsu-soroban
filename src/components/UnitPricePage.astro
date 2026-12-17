@@ -1,0 +1,242 @@
+---
+import AssumptionLinks from './AssumptionLinks.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ConsumptionTable from './ConsumptionTable.astro';
+import FAQ from './FAQ.astro';
+import { unitPrices, unitPagesUpdated } from '../data/amounts';
+import { unitPriceCopy } from '../lib/content/unit-copy';
+import { unitPriceSummary } from '../lib/tax/monthly';
+import { taxAndInsuranceTotal } from '../lib/tax/page-summary';
+import { employeeEquivalent } from '../lib/tax/employee';
+import { yen, man } from '../lib/tax/format';
+interface Props {
+  unit: number;
+}
+const { unit } = Astro.props;
+const m = unitPriceSummary(unit),
+  r = m.result;
+const copy = unitPriceCopy(unit, m);
+const index = unitPrices.indexOf(unit),
+  previous = unitPrices[index - 1],
+  next = unitPrices[index + 1];
+const burden = taxAndInsuranceTotal(r);
+const month = [
+  ['単価（売上）', m.monthly],
+  ['経費', -m.expenses / 12],
+  ['国民健康保険', -r.kk / 12],
+  ['国民年金', -r.pn / 12],
+  ['所得税', -r.it / 12],
+  ['住民税', -r.rt / 12],
+  ['個人事業税', -r.jg / 12],
+] as const;
+---
+
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  breadcrumbs={[
+    { name: 'ホーム', path: '/' },
+    { name: '月単価別の手取り', path: '/tanka/' },
+    { name: `単価${unit}万円`, path: `/tanka/${unit}/` },
+  ]}
+>
+  <article class="wrap income-article">
+    <header class="sec-title">
+      <span class="kicker">令和8年分・単身の個人事業主</span>
+      <h1>フリーランス単価{unit}万円の手取りは月いくら？</h1>
+    </header>
+    <section class="headline">
+      <h2>月単価{unit}万円で12か月働いた場合</h2>
+      <div class="income-primary-grid">
+        <div class="income-primary-metric">
+          <span class="income-primary-label">1か月あたりの手取り</span>
+          <strong class="big">{man(r.total / 12)}</strong>
+          <span class="income-primary-caption">年間 {yen(r.total)}</span>
+        </div>
+        <div class="income-primary-metric">
+          <span class="income-primary-label">税金と保険料（月あたり）</span>
+          <strong class="big">{man(burden / 12)}</strong>
+          <span class="income-primary-caption">年間 {yen(burden)}</span>
+        </div>
+      </div>
+      <dl class="summary-metrics">
+        <div>
+          <dt>年間の売上</dt>
+          <dd>{man(m.sales)}</dd>
+        </div>
+        <div>
+          <dt>経費（売上の10%と仮定）</dt>
+          <dd>{man(m.expenses)}</dd>
+        </div>
+        <div>
+          <dt>同じ手取りの会社員年収</dt>
+          <dd>約{man(employeeEquivalent(r.total))}</dd>
+        </div>
+      </dl>
+      <p class="assumptions">
+        概算であり、正確な税額を保証しません。消費税を受け取らず納めない場合の金額です。東京23区・独身・扶養なし・40歳未満・青色申告65万円控除・個人事業税あり。
+        <AssumptionLinks />
+      </p>
+      <a
+        class="primary-link"
+        href={`/tools/tedori/?sales=${m.sales / 10000}&exp=${m.expenses / 10000}`}
+      >
+        自分の経費・年齢に変えて計算する →
+      </a>
+    </section>
+    <section class="block">
+      <h2>単価{unit}万円から引かれるもの（月あたり）</h2>
+      <dl class="rows">
+        {month.map(([label, value]) => (
+          <div>
+            <dt>{label}</dt>
+            <dd>{yen(value === 0 ? 0 : value)}</dd>
+          </div>
+        ))}
+        <div>
+          <dt>手取り</dt>
+          <dd>{yen(r.total / 12)}</dd>
+        </div>
+      </dl>
+      <p>
+        年間の金額を12で割った平均です。実際には毎月引かれるのではなく、税金や国保は決まった月にまとめて払います。入金された
+        {unit}万円のうち、月{man(burden / 12)}は使わずに分けておくのが目安です。
+        <a href="/guide/shiharai-calendar/">支払う月を確認する</a>
+      </p>
+    </section>
+    <section class="block" id="consumption-tax">
+      <h2>消費税まで入れた手取り</h2>
+      <p>
+        インボイス登録をして消費税を納める場合の手取りです。契約が「{unit}
+        万円＋消費税」か「消費税込みで{unit}万円」かで変わります。
+      </p>
+      <ConsumptionTable
+        rows={m.consumption}
+        label={`単価${unit}万円`}
+        monthly
+      />
+      {m.overLimit ? (
+        <p>
+          単価{unit}万円を1年続けると、年間の売上は{man(m.sales)}
+          です。消費税の2割特例・3割特例は、2年前の課税売上高が1,000万円以下の年だけ使えます。この売上が続くと3年目からは使えなくなり、簡易課税か本則課税で納めます。インボイス登録をしていなくても、2年前の売上が1,000万円を超えた年は納税が必要です。
+        </p>
+      ) : (
+        <p>
+          単価{unit}万円なら年間の売上は{man(m.sales)}
+          で、1,000万円以下です。ほかの売上がなく、インボイス登録もしていなければ、原則として消費税の納税は免除されます。登録して納める場合は、2割特例・3割特例の対象になるかを確認してください。
+        </p>
+      )}
+      <a href="/guide/shouhizei/">
+        消費税の納税額と3割特例・簡易課税の比較を見る →
+      </a>
+    </section>
+    <section class="block">
+      <h2>稼働する月数が減った場合</h2>
+      <p>
+        契約の切れ目や休みがあると、年間の手取りは下がります。経費も売上の10%で計算しています。
+      </p>
+      <div
+        class="table-scroll"
+        tabindex="0"
+        role="region"
+        aria-label="稼働月数別の手取り"
+      >
+        <table class="data compact-table">
+          <caption class="sr-only">単価{unit}万円の稼働月数別の手取り</caption>
+          <thead>
+            <tr>
+              <th scope="col">稼働</th>
+              <th scope="col">年間の売上</th>
+              <th scope="col">年間の手取り</th>
+              <th scope="col">12で割った月額</th>
+            </tr>
+          </thead>
+          <tbody>
+            {m.byMonths.map((x) => (
+              <tr>
+                <th scope="row">{x.months}か月</th>
+                <td>{man(x.sales)}</td>
+                <td class="take">{man(x.result.total)}</td>
+                <td>{man(x.result.total / 12)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="block">
+      <h2>経費の割合を変えた場合</h2>
+      <div
+        class="table-scroll"
+        tabindex="0"
+        role="region"
+        aria-label="経費率別の手取り"
+      >
+        <table class="data compact-table">
+          <caption class="sr-only">単価{unit}万円の経費率別の手取り</caption>
+          <thead>
+            <tr>
+              <th scope="col">経費率</th>
+              <th scope="col">年間の経費</th>
+              <th scope="col">年間の手取り</th>
+              <th scope="col">月あたり</th>
+            </tr>
+          </thead>
+          <tbody>
+            {m.byRatio.map((x) => (
+              <tr>
+                <th scope="row">{Math.round(x.ratio * 100)}%</th>
+                <td>{man(x.expenses)}</td>
+                <td class="take">{man(x.result.total)}</td>
+                <td>{man(x.result.total / 12)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="assumptions">
+        手取りは経費を払った後の金額です。経費を増やすと税金は減りますが、手元に残るお金も減ります。経費率は試算の仮定で、税務上認められる割合ではありません。
+      </p>
+    </section>
+    <section class="block">
+      <h2>手取りの希望額から単価を決めたい場合</h2>
+      <p>毎月ほしい手取りを入れると、必要な売上と月単価を計算できます。</p>
+      <a class="primary-link" href="/tools/gyakusan/">
+        手取りから必要な売上を計算する →
+      </a>
+    </section>
+    <nav class="amount-neighbors" aria-label="前後の単価と早見表">
+      {previous && <a href={`/tanka/${previous}/`}>← 単価{previous}万円</a>}
+      <a href="/tanka/">月単価の早見表</a>
+      {next && <a href={`/tanka/${next}/`}>単価{next}万円 →</a>}
+    </nav>
+    <FAQ items={copy.faqs} />
+    <section class="block">
+      <h2>計算の前提と出典</h2>
+      <p>
+        令和8年分の税制と令和8年度の保険料率を使い、国保の軽減・減免などは省略しています。独立1年目は住民税や国保が前年の所得で決まるため、実際の支払額とは異なります。
+      </p>
+      <ul>
+        <li>
+          <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6501.htm">
+            国税庁：消費税の納税義務の免除
+          </a>
+        </li>
+        <li>
+          <a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice-review/index.htm">
+            国税庁：インボイス制度の令和8年度改正（3割特例など）
+          </a>
+        </li>
+        <li>
+          <a href="https://www.city.shinjuku.lg.jp/hoken/hoken01_001028.html">
+            新宿区：国民健康保険料の計算方法
+          </a>
+        </li>
+      </ul>
+      <p>
+        ページ更新日：
+        <time datetime={unitPagesUpdated}>{unitPagesUpdated}</time>
+      </p>
+    </section>
+  </article>
+</BaseLayout>

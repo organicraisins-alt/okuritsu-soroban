@@ -1,0 +1,81 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { unitPrices, unitPagesUpdated } from '../../data/amounts';
+import { unitPriceSummary } from '../../lib/tax/monthly';
+import { employeeEquivalent } from '../../lib/tax/employee';
+import { man } from '../../lib/tax/format';
+const rows = unitPrices.map((unit) => ({ unit, m: unitPriceSummary(unit) }));
+---
+
+<BaseLayout
+  title="フリーランスの月単価別 手取り早見表【40万〜120万円】"
+  description="フリーランスの月単価40万〜120万円の手取りを一覧で比較。消費税を納めない場合と、インボイス登録をして3割特例で納める場合の月あたりの手取りを確認できます。"
+  breadcrumbs={[
+    { name: 'ホーム', path: '/' },
+    { name: '月単価別の手取り', path: '/tanka/' },
+  ]}
+>
+  <article class="wrap income-article">
+    <h1>フリーランスの月単価別 手取り早見表</h1>
+    <p>
+      同じ単価で12か月働き、売上の10%を経費に使った場合の手取りです。東京23区・独身・扶養なし・40歳未満・青色65万円控除・個人事業税ありで計算しています。
+    </p>
+    <div
+      class="table-scroll"
+      tabindex="0"
+      role="region"
+      aria-label="月単価別の手取り早見表"
+    >
+      <table class="data home-table">
+        <caption>月単価40万〜120万円の手取り</caption>
+        <thead>
+          <tr>
+            <th scope="col">月単価</th>
+            <th scope="col">月の手取り</th>
+            <th scope="col">消費税込みの契約・3割特例で納税</th>
+            <th scope="col">年間の売上</th>
+            <th scope="col">年間の手取り</th>
+            <th scope="col">同じ手取りの会社員年収</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map(({ unit, m }) => (
+            <tr>
+              <th scope="row">
+                <a href={`/tanka/${unit}/`}>{unit}万円</a>
+              </th>
+              <td class="take">{man(m.result.total / 12)}</td>
+              <td>{man(m.consumption[1]!.included.result.total / 12)}</td>
+              <td>{man(m.sales)}</td>
+              <td>{man(m.result.total)}</td>
+              <td>{man(employeeEquivalent(m.result.total))}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="assumptions">
+      概算であり、正確な税額を保証しません。「月の手取り」は消費税を受け取らず納めない場合です。3割特例は2027・2028年分の制度で、2年前の課税売上高が1,000万円以下であることなどの条件があります。月単価90万円以上を12か月続けると年間の売上が1,000万円を超えます。
+    </p>
+    <section class="block">
+      <h2>単価と利益は違う数字です</h2>
+      <p>
+        単価は取引先から受け取る売上です。ここから仕事の経費を引いた利益に、税金と保険料がかかります。年間の利益が分かっている方は、利益別の早見表のほうが近い金額になります。
+      </p>
+      <a href="/nenshu/">年間の利益から手取りを見る →</a>
+    </section>
+    <section class="block">
+      <h2>ほしい手取りから単価を決める</h2>
+      <p>
+        生活費から考えるときは、毎月の手取りを先に決めて、必要な売上を計算できます。
+      </p>
+      <a class="primary-link" href="/tools/gyakusan/">
+        手取りから必要な売上を計算する →
+      </a>
+    </section>
+    <p>
+      ページ更新日：
+      <time datetime={unitPagesUpdated}>{unitPagesUpdated}</time>
+    </p>
+  </article>
+</BaseLayout>

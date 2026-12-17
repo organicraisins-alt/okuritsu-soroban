@@ -22,7 +22,9 @@ function basicChecks() {
     /4,559,160/,
   );
   assert.match(source, /令和8年分の税制・令和8年度の保険料率で計算/);
-  assert.match(source, /当サイトはアフィリエイト広告を利用しています/);
+  // 広告の掲載を始めるまでは、利用中と読める文言を出さない。
+  assert(!source.includes('アフィリエイト広告を利用しています'));
+  assert(!source.includes('仮の内容'));
   assert.match(source, /正確な税額を保証/);
   assert(!existsSync('dist/prototype'));
   const files = [

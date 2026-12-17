@@ -1,12 +1,12 @@
 {
-  "htmlCount": 67,
-  "publicCount": 60,
+  "htmlCount": 79,
+  "publicCount": 72,
   "pages": [
     {
       "path": "/404.html",
       "public": false,
-      "title": "ページが見つかりません｜億率（おくりつ）",
-      "titleLength": 20,
+      "title": "ページが見つかりません｜億率",
+      "titleLength": 14,
       "description": "指定されたページは見つかりませんでした。当サイトのホームからご確認ください。",
       "descriptionLength": 38,
       "canonical": "https://okuritsu-soroban.com/404/",
@@ -21,8 +21,8 @@
     {
       "path": "/about/",
       "public": true,
-      "title": "運営者情報と計算の確認・更新方針｜億率（おくりつ）",
-      "titleLength": 25,
+      "title": "運営者情報と計算の確認・更新方針｜億率",
+      "titleLength": 19,
       "description": "税金計算システムの構築に携わったエンジニアが運営する億率。税務関連のシステム開発経験、サイト名の由来、公式資料による料率確認、テストと検証、税制改正時の更新方針をご案内します。",
       "descriptionLength": 88,
       "canonical": "https://okuritsu-soroban.com/about/",
@@ -38,8 +38,8 @@
     {
       "path": "/contact/",
       "public": true,
-      "title": "お問い合わせ｜億率（おくりつ）",
-      "titleLength": 15,
+      "title": "お問い合わせ｜億率",
+      "titleLength": 9,
       "description": "お問い合わせ窓口は現在準備中です。計算の誤りに気づかれた場合の受付方法は、準備ができしだいこのページでお知らせします。",
       "descriptionLength": 59,
       "canonical": "https://okuritsu-soroban.com/contact/",
@@ -54,8 +54,8 @@
     {
       "path": "/dokuritsu/",
       "public": true,
-      "title": "会社員から独立する前のお金と手続きの準備｜億率（おくりつ）",
-      "titleLength": 29,
+      "title": "会社員から独立するには？お金と手続きの準備｜億率",
+      "titleLength": 24,
       "description": "会社員から独立する前に確認したい手取り・住民税・国保・届出を整理。会社員比較、独立1年目、支払いカレンダー、青色申告と任意継続、長期の資産形成へ順に進める入口です。",
       "descriptionLength": 82,
       "canonical": "https://okuritsu-soroban.com/dokuritsu/",
@@ -70,8 +70,8 @@
     {
       "path": "/guide/dokuritsu-1nenme/",
       "public": true,
-      "title": "独立1年目のお金の落とし穴と開業時の届出｜億率（おくりつ）",
-      "titleLength": 29,
+      "title": "独立1年目のお金の落とし穴と開業時の届出｜億率",
+      "titleLength": 23,
       "description": "独立初年度に備える住民税・国保の時間差、開業届と青色申告の申請期限、任意継続、消費税の基準期間を整理。会社員との比較から支払いカレンダーまで、順に確認できます。",
       "descriptionLength": 80,
       "canonical": "https://okuritsu-soroban.com/guide/dokuritsu-1nenme/",
@@ -87,8 +87,8 @@
     {
       "path": "/guide/juminzei-itsu/",
       "public": true,
-      "title": "個人事業主の住民税はいつ払う？普通徴収のしくみ｜億率（おくりつ）",
-      "titleLength": 32,
+      "title": "個人事業主の住民税はいつ払う？普通徴収のしくみ｜億率",
+      "titleLength": 26,
       "description": "個人事業主の住民税は前年所得をもとに翌年度へ。普通徴収の納期、会社員から独立した年の天引き、年額と分納額の読み方、所得税との違いを試算とともに解説します。",
       "descriptionLength": 77,
       "canonical": "https://okuritsu-soroban.com/guide/juminzei-itsu/",
@@ -104,8 +104,8 @@
     {
       "path": "/guide/kakutei-shinkoku/",
       "public": true,
-      "title": "令和8年分の確定申告｜個人事業主の準備と流れ｜億率（おくりつ）",
-      "titleLength": 31,
+      "title": "令和8年分の確定申告｜個人事業主の準備と流れ｜億率",
+      "titleLength": 25,
       "description": "令和8年分の所得税の申告期間は2027年2月16日〜3月15日。帳簿・決算書・控除証明書・源泉徴収を確認し、e-Tax提出と納付までの流れ、消費税の申告との違いを整理します。",
       "descriptionLength": 87,
       "canonical": "https://okuritsu-soroban.com/guide/kakutei-shinkoku/",
@@ -121,8 +121,8 @@
     {
       "path": "/guide/keihi/",
       "public": true,
-      "title": "フリーランスの必要経費と家事按分の考え方｜億率（おくりつ）",
-      "titleLength": 29,
+      "title": "フリーランスの必要経費と家事按分の考え方｜億率",
+      "titleLength": 23,
       "description": "仕事の支出と私用の支出を分ける必要経費の基本。家賃・通信費の家事按分、機材の減価償却、領収書の記録、経費を増やした場合の手取りを共通計算で確認します。",
       "descriptionLength": 75,
       "canonical": "https://okuritsu-soroban.com/guide/keihi/",
@@ -138,8 +138,8 @@
     {
       "path": "/guide/kojin-jigyouzei/",
       "public": true,
-      "title": "個人事業税の計算と対象業種・対象外の考え方｜億率（おくりつ）",
-      "titleLength": 30,
+      "title": "個人事業税の計算と対象業種・対象外の考え方｜億率",
+      "titleLength": 24,
       "description": "個人事業税は肩書だけでは決まりません。法定業種、事業主控除、青色申告との違い、年の途中の開業、納付時期を説明し、対象業種5%のケースを売上と経費から試算します。",
       "descriptionLength": 80,
       "canonical": "https://okuritsu-soroban.com/guide/kojin-jigyouzei/",
@@ -155,8 +155,8 @@
     {
       "path": "/guide/kokuho-takai/",
       "public": true,
-      "title": "国保が高い理由と負担を見直す方法｜任意継続と比較｜億率（おくりつ）",
-      "titleLength": 33,
+      "title": "国保が高い理由と負担を見直す方法｜任意継続と比較｜億率",
+      "titleLength": 27,
       "description": "国保が高く感じる理由を前年所得・世帯・上限から整理。減免や軽減の確認、仕事の経費と所得控除の違い、協会けんぽの任意継続との同条件の比較を概算で確認できます。",
       "descriptionLength": 78,
       "canonical": "https://okuritsu-soroban.com/guide/kokuho-takai/",
@@ -172,8 +172,8 @@
     {
       "path": "/guide/shiharai-calendar/",
       "public": true,
-      "title": "個人事業主の税金・保険料の支払いカレンダー｜億率（おくりつ）",
-      "titleLength": 30,
+      "title": "個人事業主の税金・保険料の支払いカレンダー｜億率",
+      "titleLength": 24,
       "description": "所得税・住民税・国保・年金・個人事業税をいつ払うか整理。売上と経費から月別の納付目安を計算し、独立初年度と翌年度の違い、通知書の確認、現金の残し方を解説します。",
       "descriptionLength": 80,
       "canonical": "https://okuritsu-soroban.com/guide/shiharai-calendar/",
@@ -187,10 +187,30 @@
       ]
     },
     {
+      "path": "/guide/shouhizei/",
+      "public": true,
+      "title": "消費税はいくら納める？3割特例と簡易課税を売上別に比較｜億率",
+      "titleLength": 30,
+      "description": "売上1,000万円（税抜）の消費税は、3割特例なら30万円、簡易課税のサービス業なら50万円。フリーランスが納める消費税を売上別・業種別に比較し、2割特例が終わった後の選び方をまとめました。",
+      "descriptionLength": 95,
+      "canonical": "https://okuritsu-soroban.com/guide/shouhizei/",
+      "ogImage": "https://okuritsu-soroban.com/og/default.png",
+      "schemaTypes": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebSite"
+      ]
+    },
+    {
       "path": "/guide/yotei-nouzei/",
       "public": true,
-      "title": "予定納税とは？対象・7月と11月の支払いと減額申請｜億率（おくりつ）",
-      "titleLength": 34,
+      "title": "予定納税とは？対象・7月と11月の支払いと減額申請｜億率",
+      "titleLength": 28,
       "description": "予定納税は前年の所得税をそのまま分割する制度ではありません。予定納税基準額による対象判定、7月・11月の納付、確定申告での精算、減額申請を概算ツールとともに説明します。",
       "descriptionLength": 84,
       "canonical": "https://okuritsu-soroban.com/guide/yotei-nouzei/",
@@ -206,8 +226,8 @@
     {
       "path": "/guide/zeisei-kaisei-2026/",
       "public": true,
-      "title": "令和8年の税制・料率更新で手取りはいくら変わる？｜億率（おくりつ）",
-      "titleLength": 33,
+      "title": "令和8年の税制・料率更新で手取りはいくら変わる？｜億率",
+      "titleLength": 27,
       "description": "利益別に旧プロトタイプと令和8年の現行計算を同じ関数で比較。国保の区分別上限、給与所得控除などの更新を整理し、法改正による差と計算モデルの更新を区別して解説します。",
       "descriptionLength": 82,
       "canonical": "https://okuritsu-soroban.com/guide/zeisei-kaisei-2026/",
@@ -223,8 +243,8 @@
     {
       "path": "/hikaku/kaishain-1000/",
       "public": true,
-      "title": "会社員年収1000万円と独立後の手取り比較｜億率（おくりつ）",
-      "titleLength": 30,
+      "title": "年収1000万円の手取りはいくら？独立後に同じ手取りに必要な売上｜億率",
+      "titleLength": 35,
       "description": "会社員年収1000万円の手取り7,272,800円と同じ手残りを目指す売上を試算。経費率20%なら約1,393万円。経費率を変更して税金・社会保険の内訳を比較できます。",
       "descriptionLength": 84,
       "canonical": "https://okuritsu-soroban.com/hikaku/kaishain-1000/",
@@ -242,8 +262,8 @@
     {
       "path": "/hikaku/kaishain-1100/",
       "public": true,
-      "title": "会社員年収1100万円と独立後の手取り比較｜億率（おくりつ）",
-      "titleLength": 30,
+      "title": "年収1100万円の手取りはいくら？独立後に同じ手取りに必要な売上｜億率",
+      "titleLength": 35,
       "description": "会社員年収1100万円の手取り7,925,500円と同じ手残りを目指す売上を試算。経費率20%なら約1,544.7万円。経費率を変更して税金・社会保険の内訳を比較できます。",
       "descriptionLength": 86,
       "canonical": "https://okuritsu-soroban.com/hikaku/kaishain-1100/",
@@ -261,8 +281,8 @@
     {
       "path": "/hikaku/kaishain-1200/",
       "public": true,
-      "title": "会社員年収1200万円と独立後の手取り比較｜億率（おくりつ）",
-      "titleLength": 30,
+      "title": "年収1200万円の手取りはいくら？独立後に同じ手取りに必要な売上｜億率",
+      "titleLength": 35,
       "description": "会社員年収1200万円の手取り8,553,700円と同じ手残りを目指す売上を試算。経費率20%なら約1,697.8万円。経費率を変更して税金・社会保険の内訳を比較できます。",
       "descriptionLength": 86,
       "canonical": "https://okuritsu-soroban.com/hikaku/kaishain-1200/",
@@ -280,8 +300,8 @@
     {
       "path": "/hikaku/kaishain-400/",
       "public": true,
-      "title": "会社員年収400万円と独立後の手取り比較｜億率（おくりつ）",
-      "titleLength": 29,
+      "title": "年収400万円の手取りはいくら？独立後に同じ手取りに必要な売上｜億率",
+      "titleLength": 34,
       "description": "会社員年収400万円の手取り3,178,000円と同じ手残りを目指す売上を試算。経費率20%なら約526万円。経費率を変更して税金・社会保険の内訳を比較できます。",
       "descriptionLength": 81,
       "canonical": "https://okuritsu-soroban.com/hikaku/kaishain-400/",
@@ -299,8 +319,8 @@
     {
       "path": "/hikaku/kaishain-500/",
       "public": true,
-      "title": "会社員年収500万円と独立後の手取り比較｜億率（おくりつ）",
-      "titleLength": 29,
+      "title": "年収500万円の手取りはいくら？独立後に同じ手取りに必要な売上｜億率",
+      "titleLength": 34,
       "description": "会社員年収500万円の手取り3,932,400円と同じ手残りを目指す売上を試算。経費率20%なら約667.7万円。経費率を変更して税金・社会保険の内訳を比較できます。",
       "descriptionLength": 83,
       "canonical": "https://okuritsu-soroban.com/hikaku/kaishain-500/",
@@ -318,8 +338,8 @@
     {
       "path": "/hikaku/kaishain-600/",
       "public": true,
-      "title": "会社員年収600万円と独立後の手取り比較｜億率（おくりつ）",
-      "titleLength": 29,
+      "title": "年収600万円の手取りはいくら？独立後に同じ手取りに必要な売上｜億率",
+      "titleLength": 34,
       "description": "会社員年収600万円の手取り4,662,000円と同じ手残りを目指す売上を試算。経費率20%なら約835万円。経費率を変更して税金・社会保険の内訳を比較できます。",
       "descriptionLength": 81,
       "canonical": "https://okuritsu-soroban.com/hikaku/kaishain-600/",
@@ -337,8 +357,8 @@
     {
       "path": "/hikaku/kaishain-700/",
       "public": true,
-      "title": "会社員年収700万円と独立後の手取り比較｜億率（おくりつ）",
-      "titleLength": 29,
+      "title": "年収700万円の手取りはいくら？独立後に同じ手取りに必要な売上｜億率",
+      "titleLength": 34,
       "description": "会社員年収700万円の手取り5,316,700円と同じ手残りを目指す売上を試算。経費率20%なら約980.3万円。経費率を変更して税金・社会保険の内訳を比較できます。",
       "descriptionLength": 83,
       "canonical": "https://okuritsu-soroban.com/hikaku/kaishain-700/",
@@ -356,8 +376,8 @@
     {
       "path": "/hikaku/kaishain-800/",
       "public": true,
-      "title": "会社員年収800万円と独立後の手取り比較｜億率（おくりつ）",
-      "titleLength": 29,
+      "title": "年収800万円の手取りはいくら？独立後に同じ手取りに必要な売上｜億率",
+      "titleLength": 34,
       "description": "会社員年収800万円の手取り5,953,300円と同じ手残りを目指す売上を試算。経費率20%なら約1,119.4万円。経費率を変更して税金・社会保険の内訳を比較できます。",
       "descriptionLength": 85,
       "canonical": "https://okuritsu-soroban.com/hikaku/kaishain-800/",
@@ -375,8 +395,8 @@
     {
       "path": "/hikaku/kaishain-900/",
       "public": true,
-      "title": "会社員年収900万円と独立後の手取り比較｜億率（おくりつ）",
-      "titleLength": 29,
+      "title": "年収900万円の手取りはいくら？独立後に同じ手取りに必要な売上｜億率",
+      "titleLength": 34,
       "description": "会社員年収900万円の手取り6,615,700円と同じ手残りを目指す売上を試算。経費率20%なら約1,259.2万円。経費率を変更して税金・社会保険の内訳を比較できます。",
       "descriptionLength": 85,
       "canonical": "https://okuritsu-soroban.com/hikaku/kaishain-900/",
@@ -394,8 +414,8 @@
     {
       "path": "/houjinka/shakai-hoken/",
       "public": false,
-      "title": "解説準備中：shakai-hoken｜億率（おくりつ）",
-      "titleLength": 27,
+      "title": "解説準備中：shakai-hoken｜億率",
+      "titleLength": 21,
       "description": "この解説ページは準備中です。公開済みの手取り計算と法人化シミュレーターをご利用ください。",
       "descriptionLength": 44,
       "canonical": "https://okuritsu-soroban.com/houjinka/shakai-hoken/",
@@ -410,8 +430,8 @@
     {
       "path": "/houjinka/timing/",
       "public": false,
-      "title": "解説準備中：timing｜億率（おくりつ）",
-      "titleLength": 21,
+      "title": "解説準備中：timing｜億率",
+      "titleLength": 15,
       "description": "この解説ページは準備中です。公開済みの手取り計算と法人化シミュレーターをご利用ください。",
       "descriptionLength": 44,
       "canonical": "https://okuritsu-soroban.com/houjinka/timing/",
@@ -426,8 +446,8 @@
     {
       "path": "/houjinka/yakuin-housyu/",
       "public": false,
-      "title": "解説準備中：yakuin-housyu｜億率（おくりつ）",
-      "titleLength": 28,
+      "title": "解説準備中：yakuin-housyu｜億率",
+      "titleLength": 22,
       "description": "この解説ページは準備中です。公開済みの手取り計算と法人化シミュレーターをご利用ください。",
       "descriptionLength": 44,
       "canonical": "https://okuritsu-soroban.com/houjinka/yakuin-housyu/",
@@ -442,7 +462,7 @@
     {
       "path": "/",
       "public": true,
-      "title": "フリーランスの手取りと資産形成を計算｜億率（おくりつ）",
+      "title": "フリーランスの手取り・法人化・資産形成を無料計算｜億率",
       "titleLength": 27,
       "description": "フリーランス・個人事業主のお金を数字で比較。手取り計算、法人化シミュレーター、インボイス計算を無料で利用できます。早見表と職業別のモデルケースも掲載。",
       "descriptionLength": 75,
@@ -458,8 +478,8 @@
     {
       "path": "/logic/",
       "public": true,
-      "title": "計算ロジックと税率・検算データの公開｜億率（おくりつ）",
-      "titleLength": 27,
+      "title": "計算ロジックと税率・検算データの公開｜億率",
+      "titleLength": 21,
       "description": "億率の税金・保険料と資産形成の計算方法を公開。年度パラメータ、公式出典、国保の区分別上限、端数処理、回帰テストの期待値、モンテカルロ法と既知の制約を確認できます。",
       "descriptionLength": 81,
       "canonical": "https://okuritsu-soroban.com/logic/",
@@ -474,10 +494,10 @@
     {
       "path": "/nenshu/1000/",
       "public": true,
-      "title": "フリーランス利益1,000万円の手取り｜億率（おくりつ）",
-      "titleLength": 28,
-      "description": "利益1000万円の手取りは年間6,570,960円、月547,580円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 82,
+      "title": "個人事業主・フリーランス年収1000万円の税金と手取り｜億率",
+      "titleLength": 30,
+      "description": "税金と保険料の合計は約342.9万円（所得税112.6万円・住民税77.7万円・国保95.6万円・年金21.5万円・事業税35.5万円）、手取りは約657.1万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 122,
       "canonical": "https://okuritsu-soroban.com/nenshu/1000/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-1000.png",
       "schemaTypes": [
@@ -493,10 +513,10 @@
     {
       "path": "/nenshu/1100/",
       "public": true,
-      "title": "フリーランス利益1,100万円の手取り｜億率（おくりつ）",
-      "titleLength": 28,
-      "description": "利益1100万円の手取りは年間7,184,460円、月598,705円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 82,
+      "title": "個人事業主・フリーランス年収1100万円の税金と手取り｜億率",
+      "titleLength": 30,
+      "description": "税金と保険料の合計は約381.6万円（所得税136万円・住民税87.7万円・国保95.9万円・年金21.5万円・事業税40.5万円）、手取りは約718.4万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 120,
       "canonical": "https://okuritsu-soroban.com/nenshu/1100/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-1100.png",
       "schemaTypes": [
@@ -512,10 +532,10 @@
     {
       "path": "/nenshu/1200/",
       "public": true,
-      "title": "フリーランス利益1,200万円の手取り｜億率（おくりつ）",
-      "titleLength": 28,
-      "description": "利益1200万円の手取りは年間7,742,360円、月645,197円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 82,
+      "title": "個人事業主・フリーランス年収1200万円の税金と手取り｜億率",
+      "titleLength": 30,
+      "description": "税金と保険料の合計は約425.8万円（所得税165.1万円・住民税97.7万円・国保96万円・年金21.5万円・事業税45.5万円）、手取りは約774.2万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 120,
       "canonical": "https://okuritsu-soroban.com/nenshu/1200/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-1200.png",
       "schemaTypes": [
@@ -531,10 +551,10 @@
     {
       "path": "/nenshu/1300/",
       "public": true,
-      "title": "フリーランス利益1,300万円の手取り｜億率（おくりつ）",
-      "titleLength": 28,
-      "description": "利益1300万円の手取りは年間8,255,360円、月687,947円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 82,
+      "title": "個人事業主・フリーランス年収1300万円の税金と手取り｜億率",
+      "titleLength": 30,
+      "description": "税金と保険料の合計は約474.5万円（所得税198.8万円・住民税107.7万円・国保96万円・年金21.5万円・事業税50.5万円）、手取りは約825.5万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 121,
       "canonical": "https://okuritsu-soroban.com/nenshu/1300/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-1300.png",
       "schemaTypes": [
@@ -550,10 +570,10 @@
     {
       "path": "/nenshu/1400/",
       "public": true,
-      "title": "フリーランス利益1,400万円の手取り｜億率（おくりつ）",
-      "titleLength": 28,
-      "description": "利益1400万円の手取りは年間8,768,460円、月730,705円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 82,
+      "title": "個人事業主・フリーランス年収1400万円の税金と手取り｜億率",
+      "titleLength": 30,
+      "description": "税金と保険料の合計は約523.2万円（所得税232.5万円・住民税117.7万円・国保96万円・年金21.5万円・事業税55.5万円）、手取りは約876.8万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 121,
       "canonical": "https://okuritsu-soroban.com/nenshu/1400/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-1400.png",
       "schemaTypes": [
@@ -569,10 +589,10 @@
     {
       "path": "/nenshu/1500/",
       "public": true,
-      "title": "フリーランス利益1,500万円の手取り｜億率（おくりつ）",
-      "titleLength": 28,
-      "description": "利益1500万円の手取りは年間9,281,560円、月773,463円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 82,
+      "title": "個人事業主・フリーランス年収1500万円の税金と手取り｜億率",
+      "titleLength": 30,
+      "description": "税金と保険料の合計は約571.8万円（所得税266.2万円・住民税127.7万円・国保96万円・年金21.5万円・事業税60.5万円）、手取りは約928.2万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 121,
       "canonical": "https://okuritsu-soroban.com/nenshu/1500/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-1500.png",
       "schemaTypes": [
@@ -588,10 +608,10 @@
     {
       "path": "/nenshu/1600/",
       "public": true,
-      "title": "フリーランス利益1,600万円の手取り｜億率（おくりつ）",
-      "titleLength": 28,
-      "description": "利益1600万円の手取りは年間9,794,660円、月816,222円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 82,
+      "title": "個人事業主・フリーランス年収1600万円の税金と手取り｜億率",
+      "titleLength": 30,
+      "description": "税金と保険料の合計は約620.5万円（所得税299.8万円・住民税137.7万円・国保96万円・年金21.5万円・事業税65.5万円）、手取りは約979.5万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 121,
       "canonical": "https://okuritsu-soroban.com/nenshu/1600/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-1600.png",
       "schemaTypes": [
@@ -607,10 +627,10 @@
     {
       "path": "/nenshu/1700/",
       "public": true,
-      "title": "フリーランス利益1,700万円の手取り｜億率（おくりつ）",
-      "titleLength": 28,
-      "description": "利益1700万円の手取りは年間10,307,660円、月858,972円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 83,
+      "title": "個人事業主・フリーランス年収1700万円の税金と手取り｜億率",
+      "titleLength": 30,
+      "description": "税金と保険料の合計は約669.2万円（所得税333.5万円・住民税147.7万円・国保96万円・年金21.5万円・事業税70.5万円）、手取りは約1,030.8万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 123,
       "canonical": "https://okuritsu-soroban.com/nenshu/1700/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-1700.png",
       "schemaTypes": [
@@ -626,10 +646,10 @@
     {
       "path": "/nenshu/1800/",
       "public": true,
-      "title": "フリーランス利益1,800万円の手取り｜億率（おくりつ）",
-      "titleLength": 28,
-      "description": "利益1800万円の手取りは年間10,820,760円、月901,730円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 83,
+      "title": "個人事業主・フリーランス年収1800万円の税金と手取り｜億率",
+      "titleLength": 30,
+      "description": "税金と保険料の合計は約717.9万円（所得税367.2万円・住民税157.7万円・国保96万円・年金21.5万円・事業税75.5万円）、手取りは約1,082.1万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 123,
       "canonical": "https://okuritsu-soroban.com/nenshu/1800/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-1800.png",
       "schemaTypes": [
@@ -645,10 +665,10 @@
     {
       "path": "/nenshu/1900/",
       "public": true,
-      "title": "フリーランス利益1,900万円の手取り｜億率（おくりつ）",
-      "titleLength": 28,
-      "description": "利益1900万円の手取りは年間11,333,860円、月944,488円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 83,
+      "title": "個人事業主・フリーランス年収1900万円の税金と手取り｜億率",
+      "titleLength": 30,
+      "description": "税金と保険料の合計は約766.6万円（所得税400.9万円・住民税167.7万円・国保96万円・年金21.5万円・事業税80.5万円）、手取りは約1,133.4万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 123,
       "canonical": "https://okuritsu-soroban.com/nenshu/1900/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-1900.png",
       "schemaTypes": [
@@ -664,10 +684,10 @@
     {
       "path": "/nenshu/2000/",
       "public": true,
-      "title": "フリーランス利益2,000万円の手取り｜億率（おくりつ）",
-      "titleLength": 28,
-      "description": "利益2000万円の手取りは年間11,846,860円、月987,238円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 83,
+      "title": "個人事業主・フリーランス年収2000万円の税金と手取り｜億率",
+      "titleLength": 30,
+      "description": "税金と保険料の合計は約815.3万円（所得税434.6万円・住民税177.7万円・国保96万円・年金21.5万円・事業税85.5万円）、手取りは約1,184.7万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 123,
       "canonical": "https://okuritsu-soroban.com/nenshu/2000/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-2000.png",
       "schemaTypes": [
@@ -683,10 +703,10 @@
     {
       "path": "/nenshu/300/",
       "public": true,
-      "title": "フリーランス利益300万円の手取り｜億率（おくりつ）",
-      "titleLength": 26,
-      "description": "利益300万円の手取りは年間2,321,860円、月193,488円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 81,
+      "title": "個人事業主・フリーランス年収300万円の税金と手取り｜億率",
+      "titleLength": 29,
+      "description": "税金と保険料の合計は約67.8万円（所得税4.2万円・住民税14.6万円・国保27万円・年金21.5万円・事業税0.5万円）、手取りは約232.2万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 116,
       "canonical": "https://okuritsu-soroban.com/nenshu/300/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-300.png",
       "schemaTypes": [
@@ -702,10 +722,10 @@
     {
       "path": "/nenshu/350/",
       "public": true,
-      "title": "フリーランス利益350万円の手取り｜億率（おくりつ）",
-      "titleLength": 26,
-      "description": "利益350万円の手取りは年間2,676,460円、月223,038円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 81,
+      "title": "個人事業主・フリーランス年収350万円の税金と手取り｜億率",
+      "titleLength": 29,
+      "description": "税金と保険料の合計は約82.4万円（所得税6.5万円・住民税19.1万円・国保32.3万円・年金21.5万円・事業税3万円）、手取りは約267.6万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 116,
       "canonical": "https://okuritsu-soroban.com/nenshu/350/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-350.png",
       "schemaTypes": [
@@ -721,10 +741,10 @@
     {
       "path": "/nenshu/400/",
       "public": true,
-      "title": "フリーランス利益400万円の手取り｜億率（おくりつ）",
-      "titleLength": 26,
-      "description": "利益400万円の手取りは年間3,030,960円、月252,580円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 81,
+      "title": "個人事業主・フリーランス年収400万円の税金と手取り｜億率",
+      "titleLength": 29,
+      "description": "税金と保険料の合計は約96.9万円（所得税8.8万円・住民税23.5万円・国保37.6万円・年金21.5万円・事業税5.5万円）、手取りは約303.1万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 118,
       "canonical": "https://okuritsu-soroban.com/nenshu/400/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-400.png",
       "schemaTypes": [
@@ -740,10 +760,10 @@
     {
       "path": "/nenshu/450/",
       "public": true,
-      "title": "フリーランス利益450万円の手取り｜億率（おくりつ）",
-      "titleLength": 26,
-      "description": "利益450万円の手取りは年間3,374,360円、月281,197円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 81,
+      "title": "個人事業主・フリーランス年収450万円の税金と手取り｜億率",
+      "titleLength": 29,
+      "description": "税金と保険料の合計は約112.6万円（所得税12.2万円・住民税28万円・国保42.9万円・年金21.5万円・事業税8万円）、手取りは約337.4万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 116,
       "canonical": "https://okuritsu-soroban.com/nenshu/450/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-450.png",
       "schemaTypes": [
@@ -759,10 +779,10 @@
     {
       "path": "/nenshu/500/",
       "public": true,
-      "title": "フリーランス利益500万円の手取り｜億率（おくりつ）",
-      "titleLength": 26,
-      "description": "利益500万円の手取りは年間3,706,160円、月308,847円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 81,
+      "title": "個人事業主・フリーランス年収500万円の税金と手取り｜億率",
+      "titleLength": 29,
+      "description": "税金と保険料の合計は約129.4万円（所得税16.7万円・住民税32.5万円・国保48.2万円・年金21.5万円・事業税10.5万円）、手取りは約370.6万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 121,
       "canonical": "https://okuritsu-soroban.com/nenshu/500/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-500.png",
       "schemaTypes": [
@@ -778,10 +798,10 @@
     {
       "path": "/nenshu/550/",
       "public": true,
-      "title": "フリーランス利益550万円の手取り｜億率（おくりつ）",
-      "titleLength": 26,
-      "description": "利益550万円の手取りは年間4,037,960円、月336,497円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 81,
+      "title": "個人事業主・フリーランス年収550万円の税金と手取り｜億率",
+      "titleLength": 29,
+      "description": "税金と保険料の合計は約146.2万円（所得税21.3万円・住民税37万円・国保53.5万円・年金21.5万円・事業税13万円）、手取りは約403.8万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 117,
       "canonical": "https://okuritsu-soroban.com/nenshu/550/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-550.png",
       "schemaTypes": [
@@ -797,10 +817,10 @@
     {
       "path": "/nenshu/600/",
       "public": true,
-      "title": "フリーランス利益600万円の手取り｜億率（おくりつ）",
-      "titleLength": 26,
-      "description": "利益600万円の手取りは年間4,272,960円、月356,080円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 81,
+      "title": "個人事業主・フリーランス年収600万円の税金と手取り｜億率",
+      "titleLength": 29,
+      "description": "税金と保険料の合計は約172.7万円（所得税35.5万円・住民税41.4万円・国保58.8万円・年金21.5万円・事業税15.5万円）、手取りは約427.3万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 121,
       "canonical": "https://okuritsu-soroban.com/nenshu/600/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-600.png",
       "schemaTypes": [
@@ -816,10 +836,10 @@
     {
       "path": "/nenshu/650/",
       "public": true,
-      "title": "フリーランス利益650万円の手取り｜億率（おくりつ）",
-      "titleLength": 26,
-      "description": "利益650万円の手取りは年間4,559,160円、月379,930円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 81,
+      "title": "個人事業主・フリーランス年収650万円の税金と手取り｜億率",
+      "titleLength": 29,
+      "description": "税金と保険料の合計は約194.1万円（所得税44.6万円・住民税45.9万円・国保64.1万円・年金21.5万円・事業税18万円）、手取りは約455.9万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 119,
       "canonical": "https://okuritsu-soroban.com/nenshu/650/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-650.png",
       "schemaTypes": [
@@ -835,10 +855,10 @@
     {
       "path": "/nenshu/700/",
       "public": true,
-      "title": "フリーランス利益700万円の手取り｜億率（おくりつ）",
-      "titleLength": 26,
-      "description": "利益700万円の手取りは年間4,845,260円、月403,772円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 81,
+      "title": "個人事業主・フリーランス年収700万円の税金と手取り｜億率",
+      "titleLength": 29,
+      "description": "税金と保険料の合計は約215.5万円（所得税53.8万円・住民税50.4万円・国保69.3万円・年金21.5万円・事業税20.5万円）、手取りは約484.5万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 121,
       "canonical": "https://okuritsu-soroban.com/nenshu/700/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-700.png",
       "schemaTypes": [
@@ -854,10 +874,10 @@
     {
       "path": "/nenshu/750/",
       "public": true,
-      "title": "フリーランス利益750万円の手取り｜億率（おくりつ）",
-      "titleLength": 26,
-      "description": "利益750万円の手取りは年間5,121,160円、月426,763円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 81,
+      "title": "個人事業主・フリーランス年収750万円の税金と手取り｜億率",
+      "titleLength": 29,
+      "description": "税金と保険料の合計は約237.9万円（所得税63.9万円・住民税54.8万円・国保74.6万円・年金21.5万円・事業税23万円）、手取りは約512.1万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 119,
       "canonical": "https://okuritsu-soroban.com/nenshu/750/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-750.png",
       "schemaTypes": [
@@ -873,10 +893,10 @@
     {
       "path": "/nenshu/800/",
       "public": true,
-      "title": "フリーランス利益800万円の手取り｜億率（おくりつ）",
-      "titleLength": 26,
-      "description": "利益800万円の手取りは年間5,407,260円、月450,605円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 81,
+      "title": "個人事業主・フリーランス年収800万円の税金と手取り｜億率",
+      "titleLength": 29,
+      "description": "税金と保険料の合計は約259.3万円（所得税73.1万円・住民税59.3万円・国保79.9万円・年金21.5万円・事業税25.5万円）、手取りは約540.7万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 121,
       "canonical": "https://okuritsu-soroban.com/nenshu/800/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-800.png",
       "schemaTypes": [
@@ -892,10 +912,10 @@
     {
       "path": "/nenshu/850/",
       "public": true,
-      "title": "フリーランス利益850万円の手取り｜億率（おくりつ）",
-      "titleLength": 26,
-      "description": "利益850万円の手取りは年間5,693,360円、月474,447円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 81,
+      "title": "個人事業主・フリーランス年収850万円の税金と手取り｜億率",
+      "titleLength": 29,
+      "description": "税金と保険料の合計は約280.7万円（所得税82.2万円・住民税63.8万円・国保85.2万円・年金21.5万円・事業税28万円）、手取りは約569.3万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 119,
       "canonical": "https://okuritsu-soroban.com/nenshu/850/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-850.png",
       "schemaTypes": [
@@ -911,10 +931,10 @@
     {
       "path": "/nenshu/900/",
       "public": true,
-      "title": "フリーランス利益900万円の手取り｜億率（おくりつ）",
-      "titleLength": 26,
-      "description": "利益900万円の手取りは年間5,979,560円、月498,297円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 81,
+      "title": "個人事業主・フリーランス年収900万円の税金と手取り｜億率",
+      "titleLength": 29,
+      "description": "税金と保険料の合計は約302万円（所得税91.3万円・住民税68.2万円・国保90.5万円・年金21.5万円・事業税30.5万円）、手取りは約598万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 117,
       "canonical": "https://okuritsu-soroban.com/nenshu/900/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-900.png",
       "schemaTypes": [
@@ -930,10 +950,10 @@
     {
       "path": "/nenshu/950/",
       "public": true,
-      "title": "フリーランス利益950万円の手取り｜億率（おくりつ）",
-      "titleLength": 26,
-      "description": "利益950万円の手取りは年間6,268,760円、月522,397円が目安です。令和8年の税・保険料の内訳、条件別比較、節税、法人化を具体的な数字で確認できます。",
-      "descriptionLength": 81,
+      "title": "個人事業主・フリーランス年収950万円の税金と手取り｜億率",
+      "titleLength": 29,
+      "description": "税金と保険料の合計は約323.1万円（所得税101万円・住民税72.8万円・国保94.8万円・年金21.5万円・事業税33万円）、手取りは約626.9万円。ここでの年収は売上から経費を引いた利益です。東京23区・単身・令和8年分の概算。",
+      "descriptionLength": 118,
       "canonical": "https://okuritsu-soroban.com/nenshu/950/",
       "ogImage": "https://okuritsu-soroban.com/og/nenshu-950.png",
       "schemaTypes": [
@@ -949,8 +969,8 @@
     {
       "path": "/nenshu/",
       "public": true,
-      "title": "フリーランスの利益別手取り早見表｜億率（おくりつ）",
-      "titleLength": 25,
+      "title": "フリーランスの手取りはいくら？利益別早見表｜億率",
+      "titleLength": 24,
       "description": "個人事業主の利益300万〜2,000万円の手取りを一覧で比較。令和8年分の税制と令和8年度保険料率で計算し、各金額の内訳・支払いカレンダーへ進めます。",
       "descriptionLength": 75,
       "canonical": "https://okuritsu-soroban.com/nenshu/",
@@ -965,8 +985,8 @@
     {
       "path": "/okuritsu/",
       "public": true,
-      "title": "資産1億円への到達割合をシミュレーション｜億率（おくりつ）",
-      "titleLength": 29,
+      "title": "資産1億円への到達割合をシミュレーション｜億率",
+      "titleLength": 23,
       "description": "売上・経費から税引後の積立額を計算し、目標年齢までの資産1億円への到達割合を1万回試算。資産推移の幅と、青色申告・掛金・法人化・生活費を変えた差を比較できます。",
       "descriptionLength": 80,
       "canonical": "https://okuritsu-soroban.com/okuritsu/",
@@ -984,8 +1004,8 @@
     {
       "path": "/privacy/",
       "public": true,
-      "title": "プライバシーポリシー｜億率（おくりつ）",
-      "titleLength": 19,
+      "title": "プライバシーポリシー｜億率",
+      "titleLength": 13,
       "description": "アクセス解析、広告、Cookie、計算入力と共有URLの取り扱いについて説明します。",
       "descriptionLength": 42,
       "canonical": "https://okuritsu-soroban.com/privacy/",
@@ -1000,8 +1020,8 @@
     {
       "path": "/setsuzei/aoiro-65/",
       "public": false,
-      "title": "解説準備中：aoiro-65｜億率（おくりつ）",
-      "titleLength": 23,
+      "title": "解説準備中：aoiro-65｜億率",
+      "titleLength": 17,
       "description": "この解説ページは準備中です。公開済みの手取り計算と法人化シミュレーターをご利用ください。",
       "descriptionLength": 44,
       "canonical": "https://okuritsu-soroban.com/setsuzei/aoiro-65/",
@@ -1016,8 +1036,8 @@
     {
       "path": "/setsuzei/ideco/",
       "public": false,
-      "title": "解説準備中：ideco｜億率（おくりつ）",
-      "titleLength": 20,
+      "title": "解説準備中：ideco｜億率",
+      "titleLength": 14,
       "description": "この解説ページは準備中です。公開済みの手取り計算と法人化シミュレーターをご利用ください。",
       "descriptionLength": 44,
       "canonical": "https://okuritsu-soroban.com/setsuzei/ideco/",
@@ -1032,8 +1052,8 @@
     {
       "path": "/setsuzei/shoukibo-kyousai/",
       "public": false,
-      "title": "解説準備中：shoukibo-kyousai｜億率（おくりつ）",
-      "titleLength": 31,
+      "title": "解説準備中：shoukibo-kyousai｜億率",
+      "titleLength": 25,
       "description": "この解説ページは準備中です。公開済みの手取り計算と法人化シミュレーターをご利用ください。",
       "descriptionLength": 44,
       "canonical": "https://okuritsu-soroban.com/setsuzei/shoukibo-kyousai/",
@@ -1048,8 +1068,8 @@
     {
       "path": "/shokugyo/consultant/",
       "public": true,
-      "title": "コンサルタントの手取り・経費・個人事業税｜億率（おくりつ）",
-      "titleLength": 29,
+      "title": "コンサルタントの手取り・経費・個人事業税｜億率",
+      "titleLength": 23,
       "description": "コンサルタントの売上別の手取りを共通の税計算で試算。経費率は仮定と明記し、個人事業税の扱い、インボイス登録の判断、仕事に使う経費と利益別の比較を紹介します。",
       "descriptionLength": 78,
       "canonical": "https://okuritsu-soroban.com/shokugyo/consultant/",
@@ -1067,8 +1087,8 @@
     {
       "path": "/shokugyo/designer/",
       "public": true,
-      "title": "Webデザイナーの手取り・経費・個人事業税｜億率（おくりつ）",
-      "titleLength": 30,
+      "title": "Webデザイナーの手取り・経費・個人事業税｜億率",
+      "titleLength": 24,
       "description": "Webデザイナーの売上別の手取りを共通の税計算で試算。経費率は仮定と明記し、個人事業税の扱い、インボイス登録の判断、仕事に使う経費と利益別の比較を紹介します。",
       "descriptionLength": 79,
       "canonical": "https://okuritsu-soroban.com/shokugyo/designer/",
@@ -1086,8 +1106,8 @@
     {
       "path": "/shokugyo/engineer/",
       "public": true,
-      "title": "Webエンジニアの手取り・経費・個人事業税｜億率（おくりつ）",
-      "titleLength": 30,
+      "title": "Webエンジニアの手取り・経費・個人事業税｜億率",
+      "titleLength": 24,
       "description": "Webエンジニア・プログラマーの売上別の手取りを共通の税計算で試算。経費率は仮定と明記し、個人事業税の扱い、インボイス登録の判断、仕事に使う経費と利益別の比較を紹介します。",
       "descriptionLength": 86,
       "canonical": "https://okuritsu-soroban.com/shokugyo/engineer/",
@@ -1105,8 +1125,8 @@
     {
       "path": "/shokugyo/illustrator/",
       "public": true,
-      "title": "イラストレーターの手取り・経費・個人事業税｜億率（おくりつ）",
-      "titleLength": 30,
+      "title": "イラストレーターの手取り・経費・個人事業税｜億率",
+      "titleLength": 24,
       "description": "イラストレーターの売上別の手取りを共通の税計算で試算。経費率は仮定と明記し、個人事業税の扱い、インボイス登録の判断、仕事に使う経費と利益別の比較を紹介します。",
       "descriptionLength": 79,
       "canonical": "https://okuritsu-soroban.com/shokugyo/illustrator/",
@@ -1124,8 +1144,8 @@
     {
       "path": "/shokugyo/video/",
       "public": true,
-      "title": "動画編集者の手取り・経費・個人事業税｜億率（おくりつ）",
-      "titleLength": 27,
+      "title": "動画編集者の手取り・経費・個人事業税｜億率",
+      "titleLength": 21,
       "description": "動画編集者の売上別の手取りを共通の税計算で試算。経費率は仮定と明記し、個人事業税の扱い、インボイス登録の判断、仕事に使う経費と利益別の比較を紹介します。",
       "descriptionLength": 76,
       "canonical": "https://okuritsu-soroban.com/shokugyo/video/",
@@ -1143,8 +1163,8 @@
     {
       "path": "/shokugyo/writer/",
       "public": true,
-      "title": "ライターの手取り・経費・個人事業税｜億率（おくりつ）",
-      "titleLength": 26,
+      "title": "ライターの手取り・経費・個人事業税｜億率",
+      "titleLength": 20,
       "description": "ライターの売上別の手取りを共通の税計算で試算。経費率は仮定と明記し、個人事業税の扱い、インボイス登録の判断、仕事に使う経費と利益別の比較を紹介します。",
       "descriptionLength": 75,
       "canonical": "https://okuritsu-soroban.com/shokugyo/writer/",
@@ -1160,10 +1180,216 @@
       ]
     },
     {
+      "path": "/tanka/100/",
+      "public": true,
+      "title": "フリーランス単価100万円の手取りは月いくら？｜億率",
+      "titleLength": 26,
+      "description": "月単価100万円（年間売上1,200万円）の手取りは月約58.8万円、年約706.2万円。消費税を納める場合、稼働が11・10か月の場合、経費率を変えた場合も比較。東京23区・単身・経費10%の概算です。",
+      "descriptionLength": 102,
+      "canonical": "https://okuritsu-soroban.com/tanka/100/",
+      "ogImage": "https://okuritsu-soroban.com/og/tanka-100.png",
+      "schemaTypes": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/tanka/110/",
+      "public": true,
+      "title": "フリーランス単価110万円の手取りは月いくら？｜億率",
+      "titleLength": 26,
+      "description": "月単価110万円（年間売上1,320万円）の手取りは月約64万円、年約768.1万円。消費税を納める場合、稼働が11・10か月の場合、経費率を変えた場合も比較。東京23区・単身・経費10%の概算です。",
+      "descriptionLength": 100,
+      "canonical": "https://okuritsu-soroban.com/tanka/110/",
+      "ogImage": "https://okuritsu-soroban.com/og/tanka-110.png",
+      "schemaTypes": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/tanka/120/",
+      "public": true,
+      "title": "フリーランス単価120万円の手取りは月いくら？｜億率",
+      "titleLength": 26,
+      "description": "月単価120万円（年間売上1,440万円）の手取りは月約68.6万円、年約823.5万円。消費税を納める場合、稼働が11・10か月の場合、経費率を変えた場合も比較。東京23区・単身・経費10%の概算です。",
+      "descriptionLength": 102,
+      "canonical": "https://okuritsu-soroban.com/tanka/120/",
+      "ogImage": "https://okuritsu-soroban.com/og/tanka-120.png",
+      "schemaTypes": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/tanka/40/",
+      "public": true,
+      "title": "フリーランス単価40万円の手取りは月いくら？｜億率",
+      "titleLength": 25,
+      "description": "月単価40万円（年間売上480万円）の手取りは月約27.1万円、年約325.5万円。消費税を納める場合、稼働が11・10か月の場合、経費率を変えた場合も比較。東京23区・単身・経費10%の概算です。",
+      "descriptionLength": 99,
+      "canonical": "https://okuritsu-soroban.com/tanka/40/",
+      "ogImage": "https://okuritsu-soroban.com/og/tanka-40.png",
+      "schemaTypes": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/tanka/50/",
+      "public": true,
+      "title": "フリーランス単価50万円の手取りは月いくら？｜億率",
+      "titleLength": 25,
+      "description": "月単価50万円（年間売上600万円）の手取りは月約33.1万円、年約397.2万円。消費税を納める場合、稼働が11・10か月の場合、経費率を変えた場合も比較。東京23区・単身・経費10%の概算です。",
+      "descriptionLength": 99,
+      "canonical": "https://okuritsu-soroban.com/tanka/50/",
+      "ogImage": "https://okuritsu-soroban.com/og/tanka-50.png",
+      "schemaTypes": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/tanka/60/",
+      "public": true,
+      "title": "フリーランス単価60万円の手取りは月いくら？｜億率",
+      "titleLength": 25,
+      "description": "月単価60万円（年間売上720万円）の手取りは月約37.9万円、年約454.8万円。消費税を納める場合、稼働が11・10か月の場合、経費率を変えた場合も比較。東京23区・単身・経費10%の概算です。",
+      "descriptionLength": 99,
+      "canonical": "https://okuritsu-soroban.com/tanka/60/",
+      "ogImage": "https://okuritsu-soroban.com/og/tanka-60.png",
+      "schemaTypes": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/tanka/70/",
+      "public": true,
+      "title": "フリーランス単価70万円の手取りは月いくら？｜億率",
+      "titleLength": 25,
+      "description": "月単価70万円（年間売上840万円）の手取りは月約43万円、年約515.5万円。消費税を納める場合、稼働が11・10か月の場合、経費率を変えた場合も比較。東京23区・単身・経費10%の概算です。",
+      "descriptionLength": 97,
+      "canonical": "https://okuritsu-soroban.com/tanka/70/",
+      "ogImage": "https://okuritsu-soroban.com/og/tanka-70.png",
+      "schemaTypes": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/tanka/80/",
+      "public": true,
+      "title": "フリーランス単価80万円の手取りは月いくら？｜億率",
+      "titleLength": 25,
+      "description": "月単価80万円（年間売上960万円）の手取りは月約48.1万円、年約577.3万円。消費税を納める場合、稼働が11・10か月の場合、経費率を変えた場合も比較。東京23区・単身・経費10%の概算です。",
+      "descriptionLength": 99,
+      "canonical": "https://okuritsu-soroban.com/tanka/80/",
+      "ogImage": "https://okuritsu-soroban.com/og/tanka-80.png",
+      "schemaTypes": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/tanka/90/",
+      "public": true,
+      "title": "フリーランス単価90万円の手取りは月いくら？｜億率",
+      "titleLength": 25,
+      "description": "月単価90万円（年間売上1,080万円）の手取りは月約53.3万円、年約640万円。消費税を納める場合、稼働が11・10か月の場合、経費率を変えた場合も比較。東京23区・単身・経費10%の概算です。",
+      "descriptionLength": 99,
+      "canonical": "https://okuritsu-soroban.com/tanka/90/",
+      "ogImage": "https://okuritsu-soroban.com/og/tanka-90.png",
+      "schemaTypes": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/tanka/",
+      "public": true,
+      "title": "フリーランスの月単価別 手取り早見表【40万〜120万円】｜億率",
+      "titleLength": 32,
+      "description": "フリーランスの月単価40万〜120万円の手取りを一覧で比較。消費税を納めない場合と、インボイス登録をして3割特例で納める場合の月あたりの手取りを確認できます。",
+      "descriptionLength": 79,
+      "canonical": "https://okuritsu-soroban.com/tanka/",
+      "ogImage": "https://okuritsu-soroban.com/og/default.png",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/tools/gyakusan/",
+      "public": true,
+      "title": "手取りから必要な売上を逆算｜個人事業主・フリーランス｜億率",
+      "titleLength": 29,
+      "description": "毎月ほしい手取りから、個人事業主・フリーランスに必要な売上と月単価を計算。手取り30万円なら経費10%で月44.8万円が目安です。経費率や消費税の条件も変えられます。",
+      "descriptionLength": 83,
+      "canonical": "https://okuritsu-soroban.com/tools/gyakusan/",
+      "ogImage": "https://okuritsu-soroban.com/og/default.png",
+      "schemaTypes": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebSite"
+      ]
+    },
+    {
       "path": "/tools/houjinka/",
       "public": true,
-      "title": "法人化シミュレーター｜億率（おくりつ）",
-      "titleLength": 19,
+      "title": "法人化はいくらから？個人事業主との手取り比較｜億率",
+      "titleLength": 25,
       "description": "個人事業主のままの場合と法人化した場合を、同じ売上・経費で比較します。役員報酬を調整し、利益ごとの損益分岐も確認できます。",
       "descriptionLength": 61,
       "canonical": "https://okuritsu-soroban.com/tools/houjinka/",
@@ -1178,10 +1404,10 @@
     {
       "path": "/tools/invoice/",
       "public": true,
-      "title": "インボイス計算｜億率（おくりつ）",
-      "titleLength": 16,
-      "description": "2割特例・簡易課税・本則課税の消費税額を試算し、登録する場合と登録しない場合を比べます。基準期間の売上と登録条件を指定し、改正後の特例・経過措置で試算できます。",
-      "descriptionLength": 80,
+      "title": "インボイス登録でいくら変わる？消費税を比較計算｜億率",
+      "titleLength": 26,
+      "description": "インボイスに登録する場合・しない場合の手残りを無料で比較。売上・経費・取引条件から、2割・3割特例、簡易課税、本則課税の消費税額を試算します。適用条件や経過措置、値下げの影響も確認できます。",
+      "descriptionLength": 95,
       "canonical": "https://okuritsu-soroban.com/tools/invoice/",
       "ogImage": "https://okuritsu-soroban.com/og/default.png",
       "schemaTypes": [
@@ -1194,7 +1420,7 @@
     {
       "path": "/tools/tedori/",
       "public": true,
-      "title": "フリーランス・個人事業主の手取り計算｜億率（おくりつ）",
+      "title": "フリーランスの手取りはいくら？税金・保険料を計算｜億率",
       "titleLength": 27,
       "description": "売上と経費から、所得税・住民税・国保・年金・個人事業税をまとめて計算。手取りの内訳、支払いカレンダー、節税ヒントも確認できます。",
       "descriptionLength": 64,
@@ -1209,135 +1435,160 @@
     }
   ],
   "longTitles": [
-    "/guide/kokuho-takai/",
-    "/guide/yotei-nouzei/",
-    "/guide/zeisei-kaisei-2026/"
+    "/hikaku/kaishain-1000/",
+    "/hikaku/kaishain-1100/",
+    "/hikaku/kaishain-1200/",
+    "/hikaku/kaishain-400/",
+    "/hikaku/kaishain-500/",
+    "/hikaku/kaishain-600/",
+    "/hikaku/kaishain-700/",
+    "/hikaku/kaishain-800/",
+    "/hikaku/kaishain-900/"
   ],
-  "longDescriptions": [],
+  "longDescriptions": [
+    "/nenshu/1000/",
+    "/nenshu/1300/",
+    "/nenshu/1400/",
+    "/nenshu/1500/",
+    "/nenshu/1600/",
+    "/nenshu/1700/",
+    "/nenshu/1800/",
+    "/nenshu/1900/",
+    "/nenshu/2000/",
+    "/nenshu/500/",
+    "/nenshu/600/",
+    "/nenshu/700/",
+    "/nenshu/800/"
+  ],
   "metaLengths": [
     {
       "path": "/404.html",
-      "title": 20,
+      "title": 14,
       "description": 38
     },
     {
       "path": "/about/",
-      "title": 25,
+      "title": 19,
       "description": 88
     },
     {
       "path": "/contact/",
-      "title": 15,
+      "title": 9,
       "description": 59
     },
     {
       "path": "/dokuritsu/",
-      "title": 29,
+      "title": 24,
       "description": 82
     },
     {
       "path": "/guide/dokuritsu-1nenme/",
-      "title": 29,
+      "title": 23,
       "description": 80
     },
     {
       "path": "/guide/juminzei-itsu/",
-      "title": 32,
+      "title": 26,
       "description": 77
     },
     {
       "path": "/guide/kakutei-shinkoku/",
-      "title": 31,
+      "title": 25,
       "description": 87
     },
     {
       "path": "/guide/keihi/",
-      "title": 29,
+      "title": 23,
       "description": 75
     },
     {
       "path": "/guide/kojin-jigyouzei/",
-      "title": 30,
+      "title": 24,
       "description": 80
     },
     {
       "path": "/guide/kokuho-takai/",
-      "title": 33,
+      "title": 27,
       "description": 78
     },
     {
       "path": "/guide/shiharai-calendar/",
-      "title": 30,
+      "title": 24,
       "description": 80
     },
     {
+      "path": "/guide/shouhizei/",
+      "title": 30,
+      "description": 95
+    },
+    {
       "path": "/guide/yotei-nouzei/",
-      "title": 34,
+      "title": 28,
       "description": 84
     },
     {
       "path": "/guide/zeisei-kaisei-2026/",
-      "title": 33,
+      "title": 27,
       "description": 82
     },
     {
       "path": "/hikaku/kaishain-1000/",
-      "title": 30,
+      "title": 35,
       "description": 84
     },
     {
       "path": "/hikaku/kaishain-1100/",
-      "title": 30,
+      "title": 35,
       "description": 86
     },
     {
       "path": "/hikaku/kaishain-1200/",
-      "title": 30,
+      "title": 35,
       "description": 86
     },
     {
       "path": "/hikaku/kaishain-400/",
-      "title": 29,
+      "title": 34,
       "description": 81
     },
     {
       "path": "/hikaku/kaishain-500/",
-      "title": 29,
+      "title": 34,
       "description": 83
     },
     {
       "path": "/hikaku/kaishain-600/",
-      "title": 29,
+      "title": 34,
       "description": 81
     },
     {
       "path": "/hikaku/kaishain-700/",
-      "title": 29,
+      "title": 34,
       "description": 83
     },
     {
       "path": "/hikaku/kaishain-800/",
-      "title": 29,
+      "title": 34,
       "description": 85
     },
     {
       "path": "/hikaku/kaishain-900/",
-      "title": 29,
+      "title": 34,
       "description": 85
     },
     {
       "path": "/houjinka/shakai-hoken/",
-      "title": 27,
-      "description": 44
-    },
-    {
-      "path": "/houjinka/timing/",
       "title": 21,
       "description": 44
     },
     {
+      "path": "/houjinka/timing/",
+      "title": 15,
+      "description": 44
+    },
+    {
       "path": "/houjinka/yakuin-housyu/",
-      "title": 28,
+      "title": 22,
       "description": 44
     },
     {
@@ -1347,203 +1598,258 @@
     },
     {
       "path": "/logic/",
-      "title": 27,
+      "title": 21,
       "description": 81
     },
     {
       "path": "/nenshu/1000/",
-      "title": 28,
-      "description": 82
+      "title": 30,
+      "description": 122
     },
     {
       "path": "/nenshu/1100/",
-      "title": 28,
-      "description": 82
+      "title": 30,
+      "description": 120
     },
     {
       "path": "/nenshu/1200/",
-      "title": 28,
-      "description": 82
+      "title": 30,
+      "description": 120
     },
     {
       "path": "/nenshu/1300/",
-      "title": 28,
-      "description": 82
+      "title": 30,
+      "description": 121
     },
     {
       "path": "/nenshu/1400/",
-      "title": 28,
-      "description": 82
+      "title": 30,
+      "description": 121
     },
     {
       "path": "/nenshu/1500/",
-      "title": 28,
-      "description": 82
+      "title": 30,
+      "description": 121
     },
     {
       "path": "/nenshu/1600/",
-      "title": 28,
-      "description": 82
+      "title": 30,
+      "description": 121
     },
     {
       "path": "/nenshu/1700/",
-      "title": 28,
-      "description": 83
+      "title": 30,
+      "description": 123
     },
     {
       "path": "/nenshu/1800/",
-      "title": 28,
-      "description": 83
+      "title": 30,
+      "description": 123
     },
     {
       "path": "/nenshu/1900/",
-      "title": 28,
-      "description": 83
+      "title": 30,
+      "description": 123
     },
     {
       "path": "/nenshu/2000/",
-      "title": 28,
-      "description": 83
+      "title": 30,
+      "description": 123
     },
     {
       "path": "/nenshu/300/",
-      "title": 26,
-      "description": 81
+      "title": 29,
+      "description": 116
     },
     {
       "path": "/nenshu/350/",
-      "title": 26,
-      "description": 81
+      "title": 29,
+      "description": 116
     },
     {
       "path": "/nenshu/400/",
-      "title": 26,
-      "description": 81
+      "title": 29,
+      "description": 118
     },
     {
       "path": "/nenshu/450/",
-      "title": 26,
-      "description": 81
+      "title": 29,
+      "description": 116
     },
     {
       "path": "/nenshu/500/",
-      "title": 26,
-      "description": 81
+      "title": 29,
+      "description": 121
     },
     {
       "path": "/nenshu/550/",
-      "title": 26,
-      "description": 81
+      "title": 29,
+      "description": 117
     },
     {
       "path": "/nenshu/600/",
-      "title": 26,
-      "description": 81
+      "title": 29,
+      "description": 121
     },
     {
       "path": "/nenshu/650/",
-      "title": 26,
-      "description": 81
+      "title": 29,
+      "description": 119
     },
     {
       "path": "/nenshu/700/",
-      "title": 26,
-      "description": 81
+      "title": 29,
+      "description": 121
     },
     {
       "path": "/nenshu/750/",
-      "title": 26,
-      "description": 81
+      "title": 29,
+      "description": 119
     },
     {
       "path": "/nenshu/800/",
-      "title": 26,
-      "description": 81
+      "title": 29,
+      "description": 121
     },
     {
       "path": "/nenshu/850/",
-      "title": 26,
-      "description": 81
+      "title": 29,
+      "description": 119
     },
     {
       "path": "/nenshu/900/",
-      "title": 26,
-      "description": 81
+      "title": 29,
+      "description": 117
     },
     {
       "path": "/nenshu/950/",
-      "title": 26,
-      "description": 81
+      "title": 29,
+      "description": 118
     },
     {
       "path": "/nenshu/",
-      "title": 25,
+      "title": 24,
       "description": 75
     },
     {
       "path": "/okuritsu/",
-      "title": 29,
+      "title": 23,
       "description": 80
     },
     {
       "path": "/privacy/",
-      "title": 19,
+      "title": 13,
       "description": 42
     },
     {
       "path": "/setsuzei/aoiro-65/",
-      "title": 23,
+      "title": 17,
       "description": 44
     },
     {
       "path": "/setsuzei/ideco/",
-      "title": 20,
+      "title": 14,
       "description": 44
     },
     {
       "path": "/setsuzei/shoukibo-kyousai/",
-      "title": 31,
+      "title": 25,
       "description": 44
     },
     {
       "path": "/shokugyo/consultant/",
-      "title": 29,
+      "title": 23,
       "description": 78
     },
     {
       "path": "/shokugyo/designer/",
-      "title": 30,
+      "title": 24,
       "description": 79
     },
     {
       "path": "/shokugyo/engineer/",
-      "title": 30,
+      "title": 24,
       "description": 86
     },
     {
       "path": "/shokugyo/illustrator/",
-      "title": 30,
+      "title": 24,
       "description": 79
     },
     {
       "path": "/shokugyo/video/",
-      "title": 27,
+      "title": 21,
       "description": 76
     },
     {
       "path": "/shokugyo/writer/",
-      "title": 26,
+      "title": 20,
       "description": 75
     },
     {
+      "path": "/tanka/100/",
+      "title": 26,
+      "description": 102
+    },
+    {
+      "path": "/tanka/110/",
+      "title": 26,
+      "description": 100
+    },
+    {
+      "path": "/tanka/120/",
+      "title": 26,
+      "description": 102
+    },
+    {
+      "path": "/tanka/40/",
+      "title": 25,
+      "description": 99
+    },
+    {
+      "path": "/tanka/50/",
+      "title": 25,
+      "description": 99
+    },
+    {
+      "path": "/tanka/60/",
+      "title": 25,
+      "description": 99
+    },
+    {
+      "path": "/tanka/70/",
+      "title": 25,
+      "description": 97
+    },
+    {
+      "path": "/tanka/80/",
+      "title": 25,
+      "description": 99
+    },
+    {
+      "path": "/tanka/90/",
+      "title": 25,
+      "description": 99
+    },
+    {
+      "path": "/tanka/",
+      "title": 32,
+      "description": 79
+    },
+    {
+      "path": "/tools/gyakusan/",
+      "title": 29,
+      "description": 83
+    },
+    {
       "path": "/tools/houjinka/",
-      "title": 19,
+      "title": 25,
       "description": 61
     },
     {
       "path": "/tools/invoice/",
-      "title": 16,
-      "description": 80
+      "title": 26,
+      "description": 95
     },
     {
       "path": "/tools/tedori/",

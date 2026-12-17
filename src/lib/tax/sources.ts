@@ -66,7 +66,8 @@ const labels: Record<string, string> = {
   deductions: '控除・掛金',
   blue: '青色申告控除',
   smallBusiness: '共済年額の仮定',
-  ideco: 'iDeCo年額の仮定',
+  ideco: 'iDeCo年額の仮定（2026年分）',
+  idecoFrom2027: 'iDeCo年額の仮定（2027年分以降）',
   invoice: '消費税',
   taxRate: '消費税率',
   twoTenths: '2割特例の納付割合',
@@ -141,9 +142,11 @@ function evidence(key: string) {
       : key.includes('ideco')
         ? refs.ideco
         : 'https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2070.htm';
-    period = key.includes('ideco')
-      ? '2026年11月までの第1号上限の仮定'
-      : '通年のシナリオ仮定';
+    period = key.includes('idecoFrom2027')
+      ? '2026年12月分の掛金からの第1号上限'
+      : key.includes('ideco')
+        ? '2026年11月分の掛金までの第1号上限'
+        : '通年のシナリオ仮定';
     status = '適用資格・合算枠に注意';
   }
   if (key.startsWith('jigyo')) source = refs.business;

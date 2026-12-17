@@ -1,0 +1,12 @@
+---
+import UnitPricePage from '../../components/UnitPricePage.astro';
+import { unitPrices } from '../../data/amounts';
+export function getStaticPaths() {
+  return unitPrices.map((unit) => ({
+    params: { unit: String(unit) },
+    props: { unit },
+  }));
+}
+---
+
+<UnitPricePage unit={Astro.props.unit} />

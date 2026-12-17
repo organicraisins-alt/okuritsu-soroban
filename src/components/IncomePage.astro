@@ -15,6 +15,8 @@ import {
 import { yen, man } from '../lib/tax/format';
 import { renderPR } from '../lib/tools/markup';
 import { taxAndInsuranceTotal } from '../lib/tax/page-summary';
+import { consumptionRows } from '../lib/tax/monthly';
+import ConsumptionTable from './ConsumptionTable.astro';
 import { incomeSearchCopy } from '../lib/content/income-copy';
 interface Props {
   amount: number;
@@ -27,6 +29,15 @@ const burden = taxAndInsuranceTotal(m.result);
 const index = incomeAmounts.indexOf(amount),
   previous = incomeAmounts[index - 1],
   next = incomeAmounts[index + 1];
+const salesByRatio = [0.1, 0.2, 0.3].map((ratio) => ({
+  ratio,
+  sales: Math.round(profit / (1 - ratio) / 1000) * 1000,
+}));
+const consumptionSales = salesByRatio[1]!.sales;
+const consumption = consumptionRows(
+  consumptionSales,
+  consumptionSales - profit,
+);
 const capNames = {
   medical: '医療分',
   support: '後期高齢者支援金分',
@@ -125,6 +136,27 @@ const capNames = {
       </p>
     </section>
     <IncomeBreakdown result={m.result} />
+    <section class="block" id="consumption-tax">
+      <h2>売上でいうといくら？消費税を納める場合の手取り</h2>
+      <p>
+        利益{man(profit)}になる売上は、
+        {salesByRatio
+          .map((x) => `経費${Math.round(x.ratio * 100)}%なら${man(x.sales)}`)
+          .join('、')}
+        です。
+      </p>
+      <p>
+        経費20%（売上{man(consumptionSales)}
+        ）の人がインボイス登録をして消費税を納めると、手取りは次のようになります。
+      </p>
+      <ConsumptionTable rows={consumption} label={`利益${amount}万円`} />
+      {consumptionSales > 10_000_000 && (
+        <p>
+          この売上は1,000万円を超えています。2割特例・3割特例は2年前の課税売上高が1,000万円以下の年だけ使えるため、同じ売上が続く場合は簡易課税か本則課税で考えてください。
+        </p>
+      )}
+      <a href="/guide/shouhizei/">消費税の納税額と特例を売上別に比べる →</a>
+    </section>
     <TaxDetails steps={m.steps} calendar={m.calendar} />
     <section class="block">
       <h2>申告方法・年齢などを変えた場合</h2>
@@ -161,7 +193,7 @@ const capNames = {
     <section class="block">
       <h2>小規模企業共済・iDeCoを利用した場合</h2>
       <p>
-        所得から掛金を差し引く「所得控除」による差額です。月7万円の小規模企業共済、月6.8万円のiDeCoを12か月続ける上限シナリオで比べます。
+        所得から掛金を差し引く「所得控除」による差額です。月7万円の小規模企業共済、月6.8万円のiDeCoを12か月続ける上限シナリオ（令和8年分）で比べます。iDeCoの上限は2026年12月分の掛金から月7.5万円に上がり、2027年分からは年90万円まで積み立てられます。
       </p>
       <div
         class="table-scroll"
@@ -192,7 +224,7 @@ const capNames = {
         </table>
       </div>
       <p class="assumptions">
-        税負担が減る分を、使える現金の増加と混同しないでください。掛金は将来の資産になります。iDeCoは原則60歳まで引き出せず、国民年金基金との合算上限・年度途中の制度変更などは別途確認が必要です。この表の掛金は試算上の仮定です。
+        税負担が減る分を、使える現金の増加と混同しないでください。掛金は将来の資産になります。iDeCoは原則60歳まで引き出せず、国民年金基金との合算上限などは別途確認が必要です。この表の掛金は試算上の仮定です。
       </p>
     </section>
     <section class="block">
@@ -235,7 +267,7 @@ const capNames = {
     <section class="block">
       <h2>計算の前提と出典</h2>
       <p>
-        国保は成人1人の医療・後期支援・介護・子ども支援の区分ごとに上限を適用します。会社員側の社会保険等級、住民税の調整控除、法人の配当課税は簡略化した概算です。消費税は手取りから差し引いていません。
+        国保は成人1人の医療・後期支援・介護・子ども支援の区分ごとに上限を適用します。会社員側の社会保険等級、住民税の調整控除、法人の配当課税は簡略化した概算です。「消費税を納める場合」の表を除き、消費税は手取りから差し引いていません。
       </p>
       <ul>
         <li>

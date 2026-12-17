@@ -42,7 +42,7 @@ export const presets = [
 ];
 export function contributionLimits(age: number) {
   return {
-    ideco: age >= 20 && age < 60 ? P.deductions.ideco : 0,
+    ideco: age >= 20 && age < 60 ? P.deductions.idecoFrom2027 : 0,
     kyosai: P.deductions.smallBusiness,
   };
 }

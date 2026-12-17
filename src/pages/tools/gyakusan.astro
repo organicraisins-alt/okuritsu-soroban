@@ -1,0 +1,164 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolNav from '../../components/ToolNav.astro';
+import FAQ from '../../components/FAQ.astro';
+import { renderReverse, reverseDefaults } from '../../lib/tools/gyakusan';
+import { requiredSales, reverseTargets } from '../../lib/tax/monthly';
+import { man } from '../../lib/tax/format';
+import { unitPagesUpdated } from '../../data/amounts';
+const rows = reverseTargets.map((take) => {
+  const at = (expenseRatio: number) =>
+    requiredSales({ monthly: take * 10000, expenseRatio });
+  return { take, low: at(0.1), mid: at(0.3) };
+});
+const thirty = rows.find((r) => r.take === 30)!;
+const faqs = [
+  {
+    question: '個人事業主が手取り30万円を得るには、売上はいくら必要ですか？',
+    answer: `経費が売上の10%なら月${man(thirty.low.sales / 12)}、30%なら月${man(thirty.mid.sales / 12)}が目安です。東京23区・単身・40歳未満・青色65万円控除・個人事業税あり、消費税なしで計算しています。`,
+  },
+  {
+    question: '独立1年目もこの売上で足りますか？',
+    answer:
+      '1年目は計算どおりになりません。住民税と国保は前年の所得で決まるため、会社員時代の年収によって支払額が変わります。この計算は、同じ売上が続いた年の目安として使ってください。',
+  },
+  {
+    question: '消費税はどう選べばよいですか？',
+    answer:
+      'インボイス登録をしておらず、2年前の売上が1,000万円以下なら、原則として「納めない」です。登録して納める方は、2026年分は2割特例、2027・2028年分は3割特例、条件に合わない場合は簡易課税が目安になります。',
+  },
+];
+---
+
+<BaseLayout
+  title="手取りから必要な売上を逆算｜個人事業主・フリーランス"
+  description={`毎月ほしい手取りから、個人事業主・フリーランスに必要な売上と月単価を計算。手取り30万円なら経費10%で月${man(thirty.low.sales / 12)}が目安です。経費率や消費税の条件も変えられます。`}
+  breadcrumbs={[
+    { name: 'ホーム', path: '/' },
+    { name: '手取りから必要な売上を逆算', path: '/tools/gyakusan/' },
+  ]}
+>
+  <ToolNav />
+  <article class="wrap income-article">
+    <header class="sec-title">
+      <h1>手取りから必要な売上を逆算</h1>
+      <p>毎月ほしい手取りを入れると、必要な売上が分かります。</p>
+    </header>
+    <div class="tool">
+      <form class="form" id="reverse-form" novalidate>
+        <p class="input-error" id="reverse-error" role="alert" hidden></p>
+        <div class="field">
+          <label for="reverse-take">ほしい手取り（月）</label>
+          <div class="money">
+            <input
+              id="reverse-take"
+              name="take"
+              value={reverseDefaults.take}
+              inputmode="decimal"
+              autocomplete="off"
+              aria-describedby="reverse-error"
+            />
+            <span>万円</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="reverse-rate">売上に占める経費の割合</label>
+          <div class="money">
+            <input
+              id="reverse-rate"
+              name="rate"
+              value={reverseDefaults.rate}
+              inputmode="decimal"
+              autocomplete="off"
+              aria-describedby="reverse-error"
+            />
+            <span>%</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="reverse-tax">消費税</label>
+          <select id="reverse-tax" name="tax">
+            <option value="none">納めない（免税）</option>
+            <option value="2wari">納める・2割特例（2026年分）</option>
+            <option value="3wari">納める・3割特例（2027・2028年分）</option>
+            <option value="kani">納める・簡易課税（サービス業）</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="reverse-blue">申告の方法</label>
+          <select id="reverse-blue" name="blue">
+            <option value="650000">青色申告・65万円控除</option>
+            <option value="100000">青色申告・10万円控除</option>
+            <option value="0">白色申告</option>
+          </select>
+        </div>
+        <label class="check">
+          <input type="checkbox" name="age40" />
+          <span>40〜64歳（介護保険料を含める）</span>
+        </label>
+        <label class="check">
+          <input type="checkbox" name="jigyo" checked />
+          <span>個人事業税がかかる仕事</span>
+        </label>
+        <button class="primary-link calculate-button" type="submit">
+          必要な売上を計算
+        </button>
+        <noscript>
+          <p>JavaScript無効時は、手取り30万円の例と下の早見表を表示します。</p>
+        </noscript>
+      </form>
+      <div
+        id="reverse-result"
+        class="comparison-result"
+        set:html={renderReverse(reverseDefaults)}
+      />
+    </div>
+    <p id="reverse-status" class="sr-only" role="status"></p>
+    <section class="block">
+      <h2>手取り別に必要な売上の早見表</h2>
+      <p>
+        1か月あたりの売上です。12か月同じ売上が続き、消費税を納めない場合で計算しています。
+      </p>
+      <div
+        class="table-scroll"
+        tabindex="0"
+        role="region"
+        aria-label="手取り別に必要な売上"
+      >
+        <table class="data compact-table">
+          <caption class="sr-only">手取り別に必要な月の売上</caption>
+          <thead>
+            <tr>
+              <th scope="col">ほしい手取り（月）</th>
+              <th scope="col">経費10%</th>
+              <th scope="col">経費30%</th>
+              <th scope="col">年間の売上（経費10%）</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr>
+                <th scope="row">{r.take}万円</th>
+                <td class="take">{man(r.low.sales / 12)}</td>
+                <td>{man(r.mid.sales / 12)}</td>
+                <td>{man(r.low.sales)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="assumptions">
+        東京23区・独身・扶養なし・40歳未満・青色65万円控除・個人事業税ありの概算です。
+      </p>
+      <a href="/tanka/">月単価から手取りを見る →</a>
+    </section>
+    <FAQ items={faqs} />
+    <p>
+      ページ更新日：
+      <time datetime={unitPagesUpdated}>{unitPagesUpdated}</time>
+    </p>
+  </article>
+  <script>
+    import '../../lib/tools/gyakusan-client';
+  </script>
+</BaseLayout>

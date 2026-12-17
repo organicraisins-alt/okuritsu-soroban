@@ -8,6 +8,8 @@ import {
   parseInput,
   parseSimpleInput,
   serializeInput,
+  contributionLimits,
+  validateInput,
 } from '../src/lib/okuritsu/model';
 import { sole } from '../src/lib/tax/sole';
 describe('億率の再現可能な資産形成モデル', () => {
@@ -73,6 +75,12 @@ describe('億率の再現可能な資産形成モデル', () => {
     }).total;
     expect(r.annualContribution).toBe(t - i.living);
     expect(r.freeContribution).toBe(t - i.living - 1656000);
+  });
+  it('iDeCoの上限は2026年12月分からの月7.5万円、60歳以上は0', () => {
+    expect(contributionLimits(30).ideco).toBe(75_000 * 12);
+    expect(contributionLimits(60).ideco).toBe(0);
+    expect(validateInput({ ...defaults, ideco: 900_000 })).toEqual([]);
+    expect(validateInput({ ...defaults, ideco: 900_001 })).toHaveLength(1);
   });
   it('枯渇しても負の資産を運用しない', () => {
     const r = simulate({ ...defaults, sales: 0, expenses: 0, assets: 0 });

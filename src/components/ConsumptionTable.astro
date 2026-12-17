@@ -1,0 +1,74 @@
+---
+import type { consumptionRows } from '../lib/tax/monthly';
+import { man } from '../lib/tax/format';
+interface Props {
+  rows: ReturnType<typeof consumptionRows>;
+  label: string;
+  /** Show the take-home per month instead of per year. */
+  monthly?: boolean;
+}
+const { rows, label, monthly = false } = Astro.props;
+const divisor = monthly ? 12 : 1,
+  unit = monthly ? '月の手取り' : '年の手取り';
+---
+
+<div
+  class="table-scroll"
+  tabindex="0"
+  role="region"
+  aria-label={`${label}の消費税を納める場合の手取り`}
+>
+  <table class="data consumption-table">
+    <caption class="sr-only">{label}の消費税と手取り</caption>
+    <thead>
+      <tr>
+        <th scope="col" rowspan="2">
+          納め方
+        </th>
+        <th scope="colgroup" colspan="2">
+          ＋消費税の契約
+        </th>
+        <th scope="colgroup" colspan="2">
+          消費税込みの契約
+        </th>
+      </tr>
+      <tr>
+        <th scope="col">年の納税額</th>
+        <th scope="col">{unit}</th>
+        <th scope="col">年の納税額</th>
+        <th scope="col">{unit}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map((x) => (
+        <tr>
+          <th scope="row">
+            {x.label}
+            <small>{x.period}</small>
+          </th>
+          <td>{man(x.separate.tax)}</td>
+          <td class="take">{man(x.separate.result.total / divisor)}</td>
+          <td>{man(x.included.tax)}</td>
+          <td class="take">{man(x.included.result.total / divisor)}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<p class="assumptions">
+  税込経理で、受け取った消費税を売上に、納める消費税を経費に入れた概算です。所得税・住民税・国保などは、いずれの年も令和8年分の条件で計算しています。
+</p>
+
+<style>
+  .consumption-table {
+    min-width: 560px;
+  }
+  .consumption-table small {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 400;
+  }
+  .consumption-table thead tr:nth-child(2) th {
+    text-align: right;
+  }
+</style>

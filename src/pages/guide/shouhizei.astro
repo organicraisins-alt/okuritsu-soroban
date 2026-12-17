@@ -1,0 +1,324 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FAQ from '../../components/FAQ.astro';
+import { consumptionTax, consumptionRows } from '../../lib/tax/monthly';
+import ConsumptionTable from '../../components/ConsumptionTable.astro';
+import { invoice } from '../../lib/tax/invoice';
+import { man, yen } from '../../lib/tax/format';
+import { unitPagesUpdated } from '../../data/amounts';
+import {
+  OPERATOR_NAME,
+  OPERATOR_ROLE,
+  organizationReference,
+  pageUrl,
+  serializeJsonLd,
+} from '../../../config/site.mjs';
+const title = '消費税はいくら納める？3割特例と簡易課税を売上別に比較';
+const h1 = 'フリーランスの消費税はいくら？3割特例と簡易課税を売上別に比較';
+const ten = consumptionTax(10_000_000, 0, '3割特例');
+const description = `売上1,000万円（税抜）の消費税は、3割特例なら${man(ten)}、簡易課税のサービス業なら${man(consumptionTax(10_000_000, 0, '簡易課税'))}。フリーランスが納める消費税を売上別・業種別に比較し、2割特例が終わった後の選び方をまとめました。`;
+const sales = [300, 500, 600, 700, 800, 900, 1000].map((amount) => {
+  const s = amount * 10000,
+    expenses = Math.round(s * 0.2 * 1.1);
+  return {
+    amount,
+    two: consumptionTax(s, expenses, '2割特例'),
+    three: consumptionTax(s, expenses, '3割特例'),
+    simple: consumptionTax(s, expenses, '簡易課税'),
+    actual: consumptionTax(s, expenses, '本則課税'),
+  };
+});
+const industries = [
+  { name: '卸売業', deem: 0.9 },
+  { name: '小売業', deem: 0.8 },
+  { name: '製造業・建設業など', deem: 0.7 },
+  { name: '飲食店業など、その他の事業', deem: 0.6 },
+  { name: 'サービス業（エンジニア・デザイナーなど）', deem: 0.5 },
+  { name: '不動産業', deem: 0.4 },
+].map((x) => {
+  const methods = invoice({
+    sales: 8_000_000,
+    buy: 0,
+    b2b: 1,
+    deem: x.deem,
+    taxYear: 2027,
+    baseBand: 'under1000',
+    registeredFromExempt: true,
+  }).methods;
+  const three = methods.find((m) => m.k === '3割特例')!.amt,
+    simple = methods.find((m) => m.k === '簡易課税')!.amt;
+  return {
+    ...x,
+    three,
+    simple,
+    verdict:
+      three < simple ? '3割特例' : three > simple ? '簡易課税' : '同じ金額',
+  };
+});
+const thousand = consumptionRows(10_000_000, 1_000_000);
+const faqs = [
+  {
+    question: '売上1,000万円の消費税はいくらですか？',
+    answer: `税抜の売上が1,000万円なら、受け取る消費税は100万円です。納める額は3割特例で${man(ten)}、簡易課税のサービス業で${man(consumptionTax(10_000_000, 0, '簡易課税'))}です。すべて税率10%の売上として計算しています。`,
+  },
+  {
+    question: '売上が1,000万円以下なら消費税は払わなくてよいですか？',
+    answer:
+      '2年前の課税売上高と、前年1〜6月の課税売上高などが1,000万円以下で、インボイス登録をしていなければ、原則として納税は免除されます。インボイス登録をしている方は、売上が少なくても申告と納税が必要です。',
+  },
+  {
+    question: '3割特例を使えるのはどんな人ですか？',
+    answer:
+      'インボイス登録によって免税事業者から課税事業者になった個人事業者です。2年前の課税売上高が1,000万円を超える年のほか、前年1〜6月の売上などで課税事業者になる年、高額な資産を仕入れた場合などは使えません。',
+  },
+  {
+    question: '3割特例は2029年分も使えますか？',
+    answer:
+      '個人事業者の3割特例は2027年分と2028年分の2年間です。2029年分からは簡易課税か本則課税で申告します。',
+  },
+];
+const article = Astro.site
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: h1,
+      description,
+      datePublished: unitPagesUpdated,
+      dateModified: unitPagesUpdated,
+      inLanguage: 'ja',
+      mainEntityOfPage: pageUrl(Astro.site.href, '/guide/shouhizei/'),
+      author: organizationReference(Astro.site.href),
+      publisher: organizationReference(Astro.site.href),
+    }
+  : null;
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  breadcrumbs={[
+    { name: 'ホーム', path: '/' },
+    { name: 'フリーランスの消費税', path: '/guide/shouhizei/' },
+  ]}
+>
+  <article class="wrap income-article">
+    <header class="sec-title">
+      <span class="kicker">インボイス登録をした個人事業主</span>
+      <h1>{h1}</h1>
+    </header>
+    <p class="author">
+      執筆者：
+      <a href="/about/">
+        {OPERATOR_NAME}（{OPERATOR_ROLE}）
+      </a>{' '}
+      ／ 更新日：
+      <time datetime={unitPagesUpdated}>{unitPagesUpdated}</time>
+    </p>
+    {article && (
+      <script
+        is:inline
+        type="application/ld+json"
+        set:html={serializeJsonLd(article)}
+      />
+    )}
+    <section class="headline">
+      <h2>サービス業のフリーランスは、3割特例のほうが納税額が少なくなります</h2>
+      <p>
+        売上800万円（税抜）なら、3割特例の納税額は
+        {man(consumptionTax(8_000_000, 0, '3割特例'))}、簡易課税は
+        {man(consumptionTax(8_000_000, 0, '簡易課税'))}
+        です。2割特例は2026年分の申告で終わり、2027・2028年分は3割特例に変わります。経費が多い年は、本則課税のほうが少なくなることもあります。
+      </p>
+      <a class="primary-link" href="/tools/invoice/">
+        自分の売上と経費で消費税を計算する →
+      </a>
+    </section>
+    <section class="block">
+      <h2>売上別の消費税の納税額</h2>
+      <p>
+        税抜の年間売上ごとに、1年間に納める額を比べます。簡易課税はサービス業、本則課税は経費が売上の20%の場合です。
+      </p>
+      <div
+        class="table-scroll"
+        tabindex="0"
+        role="region"
+        aria-label="売上別の消費税の納税額"
+      >
+        <table class="data compact-table">
+          <caption class="sr-only">売上別・計算方法別の消費税</caption>
+          <thead>
+            <tr>
+              <th scope="col">売上（税抜）</th>
+              <th scope="col">2割特例（2026年分）</th>
+              <th scope="col">3割特例（2027・28年分）</th>
+              <th scope="col">簡易課税</th>
+              <th scope="col">本則課税</th>
+            </tr>
+          </thead>
+          <tbody>
+            {sales.map((r) => (
+              <tr>
+                <th scope="row">{r.amount.toLocaleString('ja-JP')}万円</th>
+                <td>{man(r.two)}</td>
+                <td class="take">{man(r.three)}</td>
+                <td>{man(r.simple)}</td>
+                <td>{man(r.actual)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="assumptions">
+        売上も経費もすべて税率10%で、経費はインボイスのある支払いとして計算しています。給与や保険料など消費税のかからない支払いは、本則課税で差し引けません。納税額は100円未満の端数処理などを省略した概算です。
+      </p>
+    </section>
+    <section class="block">
+      <h2>3割特例と簡易課税は、業種で有利なほうが変わる</h2>
+      <p>
+        3割特例は、業種に関係なく受け取った消費税の3割を納めます。簡易課税は、業種ごとに決まった割合を差し引きます。売上800万円（税抜）で比べました。
+      </p>
+      <div
+        class="table-scroll"
+        tabindex="0"
+        role="region"
+        aria-label="業種別の3割特例と簡易課税の比較"
+      >
+        <table class="data industry-table">
+          <caption class="sr-only">業種別の消費税の納税額</caption>
+          <thead>
+            <tr>
+              <th scope="col">業種</th>
+              <th scope="col">3割特例</th>
+              <th scope="col">簡易課税</th>
+              <th scope="col">納税額が少ない方法</th>
+            </tr>
+          </thead>
+          <tbody>
+            {industries.map((r) => (
+              <tr>
+                <th scope="row">{r.name}</th>
+                <td>{man(r.three)}</td>
+                <td>{man(r.simple)}</td>
+                <td class="take">{r.verdict}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>
+        同じ仕事でも、契約の内容によって事業区分が変わることがあります。区分に迷う場合は税務署か税理士に確認してください。
+      </p>
+    </section>
+    <section class="block">
+      <h2>年ごとに使える方法</h2>
+      <div
+        class="table-scroll"
+        tabindex="0"
+        role="region"
+        aria-label="年ごとに使える消費税の計算方法"
+      >
+        <table class="data schedule-table">
+          <caption class="sr-only">個人事業者が使える方法</caption>
+          <thead>
+            <tr>
+              <th scope="col">年分</th>
+              <th scope="col">使える特例</th>
+              <th scope="col">2年前の課税売上高を見る年</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">2026年分</th>
+              <td>2割特例</td>
+              <td>2024年</td>
+            </tr>
+            <tr>
+              <th scope="row">2027年分</th>
+              <td>3割特例</td>
+              <td>2025年</td>
+            </tr>
+            <tr>
+              <th scope="row">2028年分</th>
+              <td>3割特例</td>
+              <td>2026年</td>
+            </tr>
+            <tr>
+              <th scope="row">2029年分から</th>
+              <td>なし</td>
+              <td>2027年以降</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        どちらの特例も、2年前の課税売上高が1,000万円以下であることと、インボイス登録によって課税事業者になったことが主な条件です。1,000万円を超えた年の2年後は、簡易課税（2年前の課税売上高が5,000万円以下の場合）か本則課税になります。
+      </p>
+      <p>
+        簡易課税は、原則として使いたい年が始まる前に届出書を出します。ただし、2割特例・3割特例を使った翌年に簡易課税へ変える場合は、その年の申告期限までに出せば間に合います。簡易課税を選ぶと、原則として2年間は続ける必要があります。
+      </p>
+    </section>
+    <section class="block">
+      <h2>売上1,000万円の手取りは、消費税でどう変わる？</h2>
+      <p>
+        売上1,000万円、経費100万円の例です。「1,000万円＋消費税」で受け取る場合と、「消費税込みで1,000万円」の場合を比べます。
+      </p>
+      <ConsumptionTable rows={thousand} label="売上1,000万円" />
+      <p>
+        消費税込みの契約では、納税額がそのまま負担になります。単価を決めるときは、消費税を別に請求できるかを先に確認してください。
+      </p>
+      <a href="/tanka/">月単価別の手取りを見る →</a>
+    </section>
+    <section class="block">
+      <h2>受け取った消費税は分けておく</h2>
+      <p>
+        個人事業者の消費税は、原則として翌年3月31日までにまとめて納めます。売上800万円（税抜）で3割特例を使うなら、年
+        {yen(consumptionTax(8_000_000, 0, '3割特例'))}、月にすると
+        {yen(consumptionTax(8_000_000, 0, '3割特例') / 12)}
+        です。入金のたびに別の口座へ移しておくと、納税のときに慌てずに済みます。
+      </p>
+      <a href="/guide/shiharai-calendar/">
+        ほかの税金と保険料の支払い月を見る →
+      </a>
+    </section>
+    <FAQ items={faqs} />
+    <section class="block">
+      <h2>公式資料</h2>
+      <ul>
+        <li>
+          <a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice-review/index.htm">
+            国税庁：インボイス制度の令和8年度改正（3割特例・簡易課税への移行）
+          </a>
+        </li>
+        <li>
+          <a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/115-2.pdf">
+            国税庁：3割特例を使えない課税期間（Q&A）
+          </a>
+        </li>
+        <li>
+          <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6505.htm">
+            国税庁：簡易課税制度
+          </a>
+        </li>
+        <li>
+          <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6501.htm">
+            国税庁：納税義務の免除
+          </a>
+        </li>
+      </ul>
+      <p class="assumptions">
+        資料の確認日：
+        <time datetime={unitPagesUpdated}>{unitPagesUpdated}</time>
+        。一般的な条件での概算です。高額な設備を買った場合など、特例を使えないことがあります。
+      </p>
+    </section>
+  </article>
+</BaseLayout>
+
+<style>
+  .industry-table {
+    min-width: 560px;
+  }
+  .schedule-table {
+    min-width: 420px;
+  }
+</style>

@@ -1,8 +1,9 @@
-import { incomeAmounts, employeeAmounts } from '../data/amounts';
+import { incomeAmounts, employeeAmounts, unitPrices } from '../data/amounts';
 import { jobs } from '../data/jobs';
 import { incomeSummary, employeeComparison } from './tax/content';
 import { jobExamples } from './tax/jobs';
 import { defaults, simulate } from './okuritsu/model';
+import { unitPriceSummary } from './tax/monthly';
 import { man } from './tax/format';
 import { SITE_LOGO, SITE_COPY, SITE_READING } from '../../config/site.mjs';
 export interface OgCard {
@@ -32,6 +33,12 @@ export function ogCards(): OgCard[] {
       title: `会社員年収${amount}万円と同じ手取り`,
       value: `必要売上 ${man(employeeComparison(amount * 10000, 0.2).sales)}`,
       note: '経費率20%／単身・青色65万円の概算',
+    })),
+    ...unitPrices.map((unit) => ({
+      slug: `tanka-${unit}`,
+      title: `フリーランス月単価${unit}万円`,
+      value: `手取り 月${man(unitPriceSummary(unit).result.total / 12)}`,
+      note: '12か月稼働・経費10%・青色65万円・40歳未満／概算',
     })),
     ...jobs.map((job) => {
       const r = jobExamples(job)[0]!;

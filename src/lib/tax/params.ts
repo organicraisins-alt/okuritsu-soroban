@@ -128,7 +128,15 @@ export const TAX_PARAMS_BY_YEAR = {
     },
     // Contribution assumptions for the phase-3 examples, not combined available-cash benefits.
     // https://www.smrj.go.jp/kyosai/skyosai/  https://www.ideco-koushiki.jp/ (limits are scenario assumptions)
-    deductions: { blue: 650_000, smallBusiness: 840_000, ideco: 816_000 },
+    // 第1号の合算上限は2026年12月分の掛金（2027年1月引落し）から月7.5万円。
+    // 2026年中に払う掛金は月6.8万円×12のまま。2026-12-17確認
+    // https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/kyoshutsu/2025kaisei.html
+    deductions: {
+      blue: 650_000,
+      smallBusiness: 840_000,
+      ideco: 816_000,
+      idecoFrom2027: 900_000,
+    },
     // TODO(要確認): prototype calendar is a same-income steady-state estimate,
     // not a first-year forecast or an exact assessment of advance-payment eligibility.
     calendar: {

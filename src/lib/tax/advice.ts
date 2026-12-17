@@ -36,7 +36,7 @@ export function taxTips(S: number, E: number, o: SoleOptions) {
       tips.push({
         gain,
         title: 'iDeCoで月6.8万円（上限）積み立てる',
-        body: '掛金は60歳まで引き出せませんが、全額が所得から引かれます。上限は試算上の仮定です。',
+        body: '掛金は60歳まで引き出せませんが、全額が所得から引かれます。令和8年分の上限で試算しています。2027年分からは月7.5万円まで積み立てられます。',
       });
   }
   return tips;

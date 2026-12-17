@@ -6,6 +6,9 @@ const required = [
   ['/okuritsu/', 'data-axis-y'],
   ['/dokuritsu/', '会社員から独立する前に知っておきたいお金のこと'],
   ['/about/', 'エンジニア歴5年'],
+  ['/tanka/60/', '消費税まで入れた手取り'],
+  ['/tools/gyakusan/', 'data-reverse-total'],
+  ['/guide/shouhizei/', '3割特例と簡易課税'],
   ['/logic/', '回帰テストのケースと期待値'],
 ];
 const stubs = [
@@ -70,8 +73,8 @@ for (const child of childUrls) {
   assert.equal(r.status, 200);
   urls.push(...[...r.html.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]));
 }
-assert.equal(urls.length, 60);
-assert.equal(new Set(urls).size, 60);
+assert.equal(urls.length, 72);
+assert.equal(new Set(urls).size, 72);
 assert.ok(stubs.every((p) => !urls.includes(origin + p)));
 /** @type {{pages:Array<{public:boolean,canonical:string}>}} */
 const inventory = JSON.parse(await readFile('docs/rebrand-pages.json', 'utf8'));
